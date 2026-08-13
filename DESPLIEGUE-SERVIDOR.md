@@ -180,3 +180,20 @@ Cuando estén listos el nombre, el número real, el dominio y la imagen OG:
 
 Mientras tanto, esta preview y la de producción son independientes: llenar el
 config real no afecta lo que se ve en http://samuel-server:8090.
+
+---
+
+## Versionado (git) — SIEMPRE pushear al terminar cambios
+El proyecto está versionado con git y tiene copia en GitHub. **Cada vez que cambies algo del sitio**
+(contenido, config, código, lo que sea), al **terminar** guardá y subí los cambios:
+
+```bash
+cd ~/sites/lumen-proms-quinces
+git add -A
+git commit -m "que cambie: <descripcion corta>"
+git push
+```
+
+- Nunca dejes cambios sin subir: cada `commit` es un punto seguro y cada `push` deja la copia en GitHub.
+- `git log --oneline` → ver el historial.
+- Si algo se rompe, se puede volver a un commit anterior (pedir ayuda para eso).
