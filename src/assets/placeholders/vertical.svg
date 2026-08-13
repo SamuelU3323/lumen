@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1600" width="900" height="1600" role="img">
+  <defs>
+    <linearGradient id="skyvertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131319"/><stop offset="1" stop-color="#0C0C11"/>
+    </linearGradient>
+    <radialGradient id="glowVvertical" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6E5CD8" stop-opacity=".55"/><stop offset="1" stop-color="#6E5CD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRvertical" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C25478" stop-opacity=".45"/><stop offset="1" stop-color="#C25478" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIvertical" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8FC4D6" stop-opacity=".3"/><stop offset="1" stop-color="#8FC4D6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamvertical" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softvertical"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft2vertical"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+    <rect width="900" height="1600" fill="url(#skyvertical)"/>
+    <ellipse cx="450" cy="520" rx="480" ry="560" fill="url(#glowVvertical)" filter="url(#soft2vertical)"/>
+    <ellipse cx="450" cy="1180" rx="440" ry="420" fill="url(#glowRvertical)" filter="url(#soft2vertical)"/>
+    <g transform="translate(0,60)"><path d="M250 -20 L180 420 L320 420 Z" fill="url(#beamvertical)" opacity="0.5"
+       transform="rotate(-14 250 0)" filter="url(#softvertical)"/><path d="M650 -20 L580 420 L720 420 Z" fill="url(#beamvertical)" opacity="0.5"
+       transform="rotate(14 650 0)" filter="url(#softvertical)"/></g>
+    <rect x="120" y="200" width="660" height="12" fill="#000" opacity=".7"/>
+    <rect x="230" y="1080" width="440" height="16" fill="#000" opacity=".78"/>
+    <g fill="#000" opacity=".82"><circle cx="8.8" cy="1536.4" r="20.1"/><path d="M-29.3 1600 q38.1 -39.5 76.2 0 z"/><circle cx="20.5" cy="1529.5" r="24.1"/><path d="M-25.3 1600 q45.8 -41.6 91.7 0 z"/><circle cx="80.7" cy="1542.2" r="22.9"/><path d="M37.1 1600 q43.6 -30.3 87.1 0 z"/><circle cx="128.1" cy="1505.0" r="17.1"/><path d="M95.5 1600 q32.6 -74.4 65.1 0 z"/><circle cx="146.5" cy="1515.4" r="16.4"/><path d="M115.3 1600 q31.2 -64.9 62.4 0 z"/><circle cx="176.8" cy="1539.0" r="20.8"/><path d="M137.3 1600 q39.5 -36.1 78.9 0 z"/><circle cx="233.2" cy="1540.4" r="20.6"/><path d="M194.1 1600 q39.1 -34.9 78.2 0 z"/><circle cx="258.1" cy="1522.2" r="25.5"/><path d="M209.6 1600 q48.5 -47.2 96.9 0 z"/><circle cx="283.1" cy="1517.5" r="22.8"/><path d="M239.8 1600 q43.3 -55.2 86.6 0 z"/><circle cx="347.1" cy="1505.8" r="23.1"/><path d="M303.3 1600 q43.9 -66.5 87.7 0 z"/><circle cx="379.8" cy="1524.2" r="22.5"/><path d="M337.0 1600 q42.8 -48.7 85.6 0 z"/><circle cx="400.8" cy="1519.4" r="25.6"/><path d="M352.3 1600 q48.6 -49.9 97.1 0 z"/><circle cx="457.9" cy="1533.0" r="22.6"/><path d="M414.9 1600 q43.0 -39.9 86.0 0 z"/><circle cx="505.3" cy="1531.0" r="15.0"/><path d="M476.8 1600 q28.5 -51.0 57.0 0 z"/><circle cx="521.1" cy="1516.3" r="19.6"/><path d="M483.9 1600 q37.3 -60.2 74.5 0 z"/><circle cx="574.7" cy="1512.9" r="18.8"/><path d="M538.9 1600 q35.8 -64.4 71.6 0 z"/><circle cx="583.0" cy="1521.5" r="16.9"/><path d="M550.8 1600 q32.2 -58.1 64.4 0 z"/><circle cx="639.8" cy="1539.9" r="15.5"/><path d="M610.4 1600 q29.4 -41.6 58.8 0 z"/><circle cx="656.5" cy="1506.4" r="23.7"/><path d="M611.4 1600 q45.1 -65.2 90.1 0 z"/><circle cx="706.8" cy="1527.8" r="15.2"/><path d="M678.1 1600 q28.8 -54.0 57.6 0 z"/><circle cx="752.3" cy="1534.2" r="15.5"/><path d="M722.8 1600 q29.4 -47.2 58.8 0 z"/><circle cx="772.7" cy="1531.6" r="17.8"/><path d="M738.9 1600 q33.8 -47.0 67.6 0 z"/><circle cx="837.7" cy="1514.2" r="24.6"/><path d="M791.0 1600 q46.8 -56.2 93.5 0 z"/><circle cx="862.4" cy="1518.7" r="24.6"/><path d="M815.6 1600 q46.8 -51.8 93.6 0 z"/></g></svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img">
+  <defs>
+    <linearGradient id="skyescenariogeneral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131319"/><stop offset="1" stop-color="#0C0C11"/>
+    </linearGradient>
+    <radialGradient id="glowVescenariogeneral" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6E5CD8" stop-opacity=".55"/><stop offset="1" stop-color="#6E5CD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRescenariogeneral" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C25478" stop-opacity=".45"/><stop offset="1" stop-color="#C25478" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIescenariogeneral" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8FC4D6" stop-opacity=".3"/><stop offset="1" stop-color="#8FC4D6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamescenariogeneral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softescenariogeneral"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft2escenariogeneral"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+    <rect width="1600" height="900" fill="url(#skyescenariogeneral)"/>
+    <ellipse cx="480" cy="300" rx="520" ry="380" fill="url(#glowVescenariogeneral)" filter="url(#soft2escenariogeneral)"/>
+    <ellipse cx="1180" cy="360" rx="460" ry="340" fill="url(#glowRescenariogeneral)" filter="url(#soft2escenariogeneral)"/>
+    <g transform="translate(0,60)"><path d="M300 -20 L210 420 L390 420 Z" fill="url(#beamescenariogeneral)" opacity="0.5"
+       transform="rotate(-16 300 0)" filter="url(#softescenariogeneral)"/><path d="M640 -20 L570 420 L710 420 Z" fill="url(#beamescenariogeneral)" opacity="0.4"
+       transform="rotate(-5 640 0)" filter="url(#softescenariogeneral)"/><path d="M980 -20 L900 420 L1060 420 Z" fill="url(#beamescenariogeneral)" opacity="0.45"
+       transform="rotate(7 980 0)" filter="url(#softescenariogeneral)"/><path d="M1300 -20 L1235 420 L1365 420 Z" fill="url(#beamescenariogeneral)" opacity="0.35"
+       transform="rotate(17 1300 0)" filter="url(#softescenariogeneral)"/></g>
+    <!-- truss superior -->
+    <rect x="180" y="96" width="1240" height="13" fill="#000" opacity=".72"/>
+    <g fill="#000" opacity=".6"><rect x="196" y="109" width="9" height="30" rx="3"/><rect x="252" y="109" width="9" height="30" rx="3"/><rect x="308" y="109" width="9" height="30" rx="3"/><rect x="364" y="109" width="9" height="30" rx="3"/><rect x="420" y="109" width="9" height="30" rx="3"/><rect x="476" y="109" width="9" height="30" rx="3"/><rect x="532" y="109" width="9" height="30" rx="3"/><rect x="588" y="109" width="9" height="30" rx="3"/><rect x="644" y="109" width="9" height="30" rx="3"/><rect x="700" y="109" width="9" height="30" rx="3"/><rect x="756" y="109" width="9" height="30" rx="3"/><rect x="812" y="109" width="9" height="30" rx="3"/><rect x="868" y="109" width="9" height="30" rx="3"/><rect x="924" y="109" width="9" height="30" rx="3"/><rect x="980" y="109" width="9" height="30" rx="3"/><rect x="1036" y="109" width="9" height="30" rx="3"/><rect x="1092" y="109" width="9" height="30" rx="3"/><rect x="1148" y="109" width="9" height="30" rx="3"/><rect x="1204" y="109" width="9" height="30" rx="3"/><rect x="1260" y="109" width="9" height="30" rx="3"/><rect x="1316" y="109" width="9" height="30" rx="3"/><rect x="1372" y="109" width="9" height="30" rx="3"/></g>
+    <!-- pantalla LED -->
+    <rect x="560" y="190" width="480" height="272" rx="6" fill="#000" opacity=".55"/>
+    <rect x="572" y="202" width="456" height="248" rx="3" fill="#6E5CD8" opacity=".16"/>
+    <g stroke="#8FC4D6" stroke-opacity=".12" stroke-width="1">
+      <line x1="572" y1="202" x2="572" y2="450"/><line x1="617.6" y1="202" x2="617.6" y2="450"/><line x1="663.2" y1="202" x2="663.2" y2="450"/><line x1="708.8" y1="202" x2="708.8" y2="450"/><line x1="754.4" y1="202" x2="754.4" y2="450"/><line x1="800" y1="202" x2="800" y2="450"/><line x1="845.6" y1="202" x2="845.6" y2="450"/><line x1="891.2" y1="202" x2="891.2" y2="450"/><line x1="936.8" y1="202" x2="936.8" y2="450"/><line x1="982.4000000000001" y1="202" x2="982.4000000000001" y2="450"/><line x1="1028" y1="202" x2="1028" y2="450"/>
+      <line x1="572" y1="202" x2="1028" y2="202"/><line x1="572" y1="243.3" x2="1028" y2="243.3"/><line x1="572" y1="284.6" x2="1028" y2="284.6"/><line x1="572" y1="325.9" x2="1028" y2="325.9"/><line x1="572" y1="367.2" x2="1028" y2="367.2"/><line x1="572" y1="408.5" x2="1028" y2="408.5"/><line x1="572" y1="449.79999999999995" x2="1028" y2="449.79999999999995"/>
+    </g>
+    <!-- tarima -->
+    <rect x="420" y="560" width="760" height="18" fill="#000" opacity=".8"/>
+    <rect x="420" y="578" width="760" height="54" fill="#000" opacity=".62"/>
+    <ellipse cx="800" cy="566" rx="330" ry="26" fill="#DCC9A6" opacity=".07"/>
+    <g fill="#000" opacity=".82"><circle cx="3.9" cy="835.1" r="15.0"/><path d="M-24.6 900 q28.5 -47.0 56.9 0 z"/><circle cx="59.5" cy="835.5" r="18.5"/><path d="M24.3 900 q35.2 -42.3 70.3 0 z"/><circle cx="94.8" cy="851.5" r="20.8"/><path d="M55.3 900 q39.5 -23.6 79.0 0 z"/><circle cx="139.9" cy="847.3" r="14.1"/><path d="M113.0 900 q26.8 -35.7 53.7 0 z"/><circle cx="179.7" cy="840.6" r="12.7"/><path d="M155.6 900 q24.1 -44.1 48.3 0 z"/><circle cx="181.2" cy="830.5" r="12.8"/><path d="M156.8 900 q24.4 -54.1 48.8 0 z"/><circle cx="257.0" cy="828.1" r="19.8"/><path d="M219.3 900 q37.6 -48.2 75.2 0 z"/><circle cx="262.5" cy="836.7" r="18.0"/><path d="M228.4 900 q34.2 -41.7 68.4 0 z"/><circle cx="308.2" cy="851.7" r="20.6"/><path d="M269.0 900 q39.1 -23.6 78.2 0 z"/><circle cx="372.1" cy="853.1" r="13.5"/><path d="M346.4 900 q25.7 -30.6 51.4 0 z"/><circle cx="408.7" cy="823.8" r="19.1"/><path d="M372.3 900 q36.3 -53.2 72.7 0 z"/><circle cx="452.7" cy="828.0" r="20.0"/><path d="M414.6 900 q38.1 -47.9 76.2 0 z"/><circle cx="461.4" cy="848.8" r="15.4"/><path d="M432.3 900 q29.2 -32.8 58.3 0 z"/><circle cx="526.4" cy="843.6" r="15.8"/><path d="M496.4 900 q30.0 -37.5 59.9 0 z"/><circle cx="571.6" cy="823.4" r="15.1"/><path d="M542.9 900 q28.7 -58.5 57.4 0 z"/><circle cx="602.3" cy="837.9" r="14.0"/><path d="M575.6 900 q26.7 -45.3 53.4 0 z"/><circle cx="643.0" cy="843.6" r="16.1"/><path d="M612.4 900 q30.5 -37.1 61.1 0 z"/><circle cx="693.6" cy="841.7" r="17.8"/><path d="M659.7 900 q33.9 -36.9 67.7 0 z"/><circle cx="728.7" cy="840.1" r="17.7"/><path d="M695.1 900 q33.6 -38.7 67.2 0 z"/><circle cx="762.9" cy="851.1" r="14.4"/><path d="M735.6 900 q27.3 -31.7 54.7 0 z"/><circle cx="803.7" cy="838.1" r="17.1"/><path d="M771.1 900 q32.5 -41.3 65.0 0 z"/><circle cx="831.8" cy="851.3" r="16.4"/><path d="M800.6 900 q31.2 -29.0 62.4 0 z"/><circle cx="890.8" cy="849.9" r="14.1"/><path d="M864.1 900 q26.7 -33.3 53.4 0 z"/><circle cx="934.0" cy="832.4" r="17.9"/><path d="M900.1 900 q33.9 -46.1 67.9 0 z"/><circle cx="977.3" cy="837.2" r="14.5"/><path d="M949.7 900 q27.6 -45.4 55.1 0 z"/><circle cx="995.7" cy="830.2" r="18.1"/><path d="M961.3 900 q34.4 -48.0 68.9 0 z"/><circle cx="1029.3" cy="832.4" r="14.0"/><path d="M1002.7 900 q26.5 -50.8 53.1 0 z"/><circle cx="1060.0" cy="826.8" r="14.8"/><path d="M1031.8 900 q28.2 -55.4 56.3 0 z"/><circle cx="1130.7" cy="841.2" r="16.2"/><path d="M1099.8 900 q30.8 -39.3 61.7 0 z"/><circle cx="1160.4" cy="843.8" r="14.5"/><path d="M1132.7 900 q27.6 -38.7 55.3 0 z"/><circle cx="1213.7" cy="833.2" r="14.8"/><path d="M1185.6 900 q28.2 -49.0 56.3 0 z"/><circle cx="1222.4" cy="830.0" r="20.4"/><path d="M1183.5 900 q38.8 -45.5 77.6 0 z"/><circle cx="1277.9" cy="825.1" r="13.8"/><path d="M1251.7 900 q26.2 -58.4 52.4 0 z"/><circle cx="1311.5" cy="838.1" r="14.2"/><path d="M1284.5 900 q27.1 -44.8 54.1 0 z"/><circle cx="1371.0" cy="854.1" r="15.6"/><path d="M1341.4 900 q29.6 -27.2 59.2 0 z"/><circle cx="1396.8" cy="819.3" r="13.2"/><path d="M1371.8 900 q25.0 -64.9 50.1 0 z"/><circle cx="1431.1" cy="833.3" r="17.6"/><path d="M1397.7 900 q33.4 -45.6 66.9 0 z"/><circle cx="1495.9" cy="819.9" r="19.0"/><path d="M1459.9 900 q36.0 -57.3 72.1 0 z"/><circle cx="1510.3" cy="836.7" r="14.3"/><path d="M1483.1 900 q27.2 -46.1 54.3 0 z"/><circle cx="1555.8" cy="836.3" r="19.6"/><path d="M1518.6 900 q37.2 -40.2 74.4 0 z"/></g></svg>

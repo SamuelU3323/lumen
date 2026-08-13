@@ -1,0 +1,190 @@
+{
+  "_comment": "Textos legales, es + en. ⚠️ BORRADOR — debe revisarlo un abogado antes de publicar. Los campos entre corchetes son datos que hay que completar. Base: Ley 1581 de 2012 y Decreto 1074 de 2015 (Colombia).",
+  "_aviso": "No soy abogado y esto no es asesoría jurídica. Es una estructura correcta y completa según la ley citada, pero el contenido definitivo lo tiene que validar el área legal de Producción Técnica SAS.",
+
+  "es": {
+    "privacy": {
+      "slug": "privacidad",
+      "title": "Política de Tratamiento de Datos Personales",
+      "updated": "Última actualización",
+      "back": "Volver al inicio",
+      "intro": "Producción Técnica S.A.S., identificada con NIT {{LEGAL_NIT}}, con domicilio en {{ADDRESS_STREET}}, Bogotá D.C., Colombia (en adelante «la Empresa»), es responsable del tratamiento de los datos personales que usted suministra a través de este sitio web. Esta política se expide en cumplimiento de la Ley 1581 de 2012, el Decreto 1074 de 2015 y demás normas concordantes.",
+      "sections": [
+        {
+          "h": "1. Datos que recolectamos",
+          "p": "A través del formulario de cotización recolectamos únicamente: nombre, número de teléfono o WhatsApp, tipo de evento, fecha tentativa, número aproximado de invitados, rango de presupuesto, canal de contacto preferido y cualquier información que usted decida incluir en el campo de mensaje. No recolectamos datos sensibles, datos financieros ni documentos de identidad a través de este sitio."
+        },
+        {
+          "h": "2. Finalidad del tratamiento",
+          "p": "Sus datos se usan exclusivamente para: (i) responder su solicitud de cotización; (ii) elaborar y enviarle una propuesta comercial; (iii) contactarlo por el canal que usted indique para dar seguimiento a esa solicitud; y (iv) cumplir obligaciones legales y contractuales derivadas de una eventual contratación. <strong>No vendemos, arrendamos ni cedemos sus datos a terceros con fines comerciales.</strong>"
+        },
+        {
+          "h": "3. Autorización",
+          "p": "Al marcar la casilla de autorización en el formulario y enviarlo, usted declara de manera libre, previa, expresa e informada que autoriza a la Empresa a tratar sus datos personales para las finalidades descritas. Esta autorización es voluntaria: puede no otorgarla, en cuyo caso no podremos procesar su solicitud por este medio, pero podrá contactarnos directamente por WhatsApp o correo."
+        },
+        {
+          "h": "4. Menores de edad",
+          "p": "Este sitio promociona servicios para celebraciones de jóvenes. <strong>El formulario está dirigido a personas mayores de edad</strong> —madres, padres, acudientes o comités de padres—. Si usted es menor de 18 años, no diligencie el formulario sin la autorización de su representante legal. Cuando el tratamiento involucre datos de menores, se realizará atendiendo su interés superior y el respeto de sus derechos fundamentales, y solo con autorización del representante legal, conforme al artículo 7 de la Ley 1581 de 2012."
+        },
+        {
+          "h": "5. Derechos del titular",
+          "p": "Como titular de sus datos personales usted tiene derecho a: conocer, actualizar y rectificar sus datos; solicitar prueba de la autorización otorgada; ser informado sobre el uso que se ha dado a sus datos; presentar quejas ante la Superintendencia de Industria y Comercio por infracciones a la ley; revocar la autorización y solicitar la supresión de sus datos cuando proceda; y acceder de forma gratuita a sus datos."
+        },
+        {
+          "h": "6. Cómo ejercer sus derechos",
+          "p": "Puede ejercer cualquiera de estos derechos escribiendo a <strong>{{EMAIL}}</strong> o al WhatsApp <strong>{{WA_DISPLAY}}</strong>, indicando su nombre, el derecho que desea ejercer y los hechos que dan lugar a la solicitud. Las consultas se atienden en un plazo máximo de diez (10) días hábiles y los reclamos en quince (15) días hábiles, prorrogables conforme a la ley."
+        },
+        {
+          "h": "7. Conservación",
+          "p": "Conservamos sus datos mientras dure la gestión comercial de su solicitud y, en caso de contratación, durante el tiempo que exijan las obligaciones legales, contables y fiscales aplicables. Cumplido ese término, los datos se suprimen o anonimizan."
+        },
+        {
+          "h": "8. Seguridad",
+          "p": "Este sitio no almacena información en servidores propios. Los datos que usted envía viajan directamente al canal de contacto que corresponda (WhatsApp o el servicio de correo configurado) bajo conexión cifrada. Aplicamos medidas técnicas y administrativas razonables para proteger la información de acceso no autorizado."
+        },
+        {
+          "h": "9. Cookies y analítica",
+          "p": "Este sitio <strong>no utiliza cookies de seguimiento ni herramientas de analítica de terceros</strong> en su configuración actual. Si en el futuro se habilitan, esta política se actualizará y se solicitará su consentimiento previo mediante el mecanismo correspondiente."
+        },
+        {
+          "h": "10. Vigencia y cambios",
+          "p": "Esta política rige desde su fecha de publicación. Cualquier modificación sustancial se comunicará a través de este mismo sitio. Le recomendamos revisarla periódicamente."
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terminos",
+      "title": "Términos y Condiciones de Uso",
+      "updated": "Última actualización",
+      "back": "Volver al inicio",
+      "intro": "Los presentes términos regulan el uso del sitio web de {{BRAND_NAME}}, una línea de servicios de Producción Técnica S.A.S., NIT {{LEGAL_NIT}}. Al navegar por este sitio usted acepta estos términos.",
+      "sections": [
+        {
+          "h": "1. Objeto del sitio",
+          "p": "Este sitio tiene una finalidad exclusivamente informativa y comercial: presentar los servicios de producción técnica para proms y quinceañeras y facilitar el contacto con la Empresa. No constituye una plataforma de venta ni permite realizar pagos en línea."
+        },
+        {
+          "h": "2. Cotizaciones",
+          "p": "La información sobre paquetes, contenidos y precios publicada en este sitio tiene carácter <strong>indicativo y no constituye una oferta comercial vinculante</strong>. Los valores definitivos, el alcance del servicio y las condiciones aplicables se establecen únicamente en la cotización formal y en el contrato que se suscriba entre las partes."
+        },
+        {
+          "h": "3. Disponibilidad y reservas",
+          "p": "La disponibilidad de fechas está sujeta a confirmación. Ninguna solicitud enviada por este sitio constituye una reserva. La reserva se perfecciona únicamente con la firma del contrato y el pago del anticipo acordado, según las condiciones que se informen en la cotización."
+        },
+        {
+          "h": "4. Propiedad intelectual",
+          "p": "Los textos, imágenes, diseños, marcas y demás contenidos de este sitio son propiedad de Producción Técnica S.A.S. o se usan con autorización. Queda prohibida su reproducción, distribución o modificación sin autorización previa y escrita."
+        },
+        {
+          "h": "5. Contenido de terceros",
+          "p": "Este sitio puede contener enlaces a plataformas externas (WhatsApp, Instagram). La Empresa no controla ni responde por el contenido, las políticas de privacidad ni las prácticas de esos terceros."
+        },
+        {
+          "h": "6. Limitación de responsabilidad",
+          "p": "La Empresa procura que la información publicada sea exacta y esté actualizada, pero no garantiza que el sitio esté libre de errores o interrupciones. En ningún caso responderá por daños derivados del uso o la imposibilidad de uso del sitio, salvo en los casos en que la ley no permita esta limitación."
+        },
+        {
+          "h": "7. Ley aplicable y jurisdicción",
+          "p": "Estos términos se rigen por la legislación de la República de Colombia. Cualquier controversia se someterá a los jueces y tribunales competentes de la ciudad de Bogotá D.C."
+        },
+        {
+          "h": "8. Contacto",
+          "p": "Para cualquier consulta sobre estos términos puede escribir a <strong>{{EMAIL}}</strong> o al WhatsApp <strong>{{WA_DISPLAY}}</strong>."
+        }
+      ]
+    }
+  },
+
+  "en": {
+    "privacy": {
+      "slug": "privacy",
+      "title": "Personal Data Processing Policy",
+      "updated": "Last updated",
+      "back": "Back to homepage",
+      "intro": "Producción Técnica S.A.S., tax ID (NIT) {{LEGAL_NIT}}, registered at {{ADDRESS_STREET}}, Bogotá D.C., Colombia (\"the Company\"), is the controller of the personal data you provide through this website. This policy is issued in compliance with Colombian Law 1581 of 2012, Decree 1074 of 2015 and related regulations.",
+      "sections": [
+        {
+          "h": "1. Data we collect",
+          "p": "Through the quote form we collect only: name, phone or WhatsApp number, event type, tentative date, approximate number of guests, budget range, preferred contact channel, and anything you choose to include in the message field. We do not collect sensitive data, financial data or identity documents through this site."
+        },
+        {
+          "h": "2. Purpose of processing",
+          "p": "Your data is used exclusively to: (i) respond to your quote request; (ii) prepare and send you a commercial proposal; (iii) contact you through the channel you indicate to follow up on that request; and (iv) comply with legal and contractual obligations arising from any eventual engagement. <strong>We do not sell, rent or transfer your data to third parties for commercial purposes.</strong>"
+        },
+        {
+          "h": "3. Authorisation",
+          "p": "By ticking the authorisation box on the form and submitting it, you freely, expressly and knowingly authorise the Company to process your personal data for the purposes described. This authorisation is voluntary: you may withhold it, in which case we cannot process your request through this channel, but you may still contact us directly via WhatsApp or email."
+        },
+        {
+          "h": "4. Minors",
+          "p": "This site promotes services for young people's celebrations. <strong>The form is intended for adults</strong> — parents, guardians or parents' committees. If you are under 18, do not complete the form without your legal guardian's authorisation. Where processing involves minors' data, it will be carried out in their best interest and with respect for their fundamental rights, and only with the legal guardian's authorisation, pursuant to article 7 of Law 1581 of 2012."
+        },
+        {
+          "h": "5. Data subject rights",
+          "p": "As the owner of your personal data you have the right to: access, update and rectify your data; request proof of the authorisation granted; be informed about the use given to your data; file complaints with the Superintendency of Industry and Commerce for breaches of the law; revoke the authorisation and request deletion of your data where applicable; and access your data free of charge."
+        },
+        {
+          "h": "6. How to exercise your rights",
+          "p": "You may exercise any of these rights by writing to <strong>{{EMAIL}}</strong> or via WhatsApp at <strong>{{WA_DISPLAY}}</strong>, stating your name, the right you wish to exercise and the facts giving rise to the request. Queries are answered within a maximum of ten (10) business days and claims within fifteen (15) business days, extendable as provided by law."
+        },
+        {
+          "h": "7. Retention",
+          "p": "We retain your data for the duration of the commercial handling of your request and, if a contract is signed, for as long as applicable legal, accounting and tax obligations require. After that period the data is deleted or anonymised."
+        },
+        {
+          "h": "8. Security",
+          "p": "This site does not store information on its own servers. The data you submit travels directly to the relevant contact channel (WhatsApp or the configured email service) over an encrypted connection. We apply reasonable technical and administrative measures to protect information from unauthorised access."
+        },
+        {
+          "h": "9. Cookies and analytics",
+          "p": "In its current configuration this site <strong>uses no tracking cookies and no third-party analytics tools</strong>. Should these be enabled in future, this policy will be updated and your prior consent will be requested through the appropriate mechanism."
+        },
+        {
+          "h": "10. Term and changes",
+          "p": "This policy is effective from its publication date. Any substantial change will be communicated through this site. We recommend reviewing it periodically."
+        }
+      ]
+    },
+    "terms": {
+      "slug": "terms",
+      "title": "Terms and Conditions of Use",
+      "updated": "Last updated",
+      "back": "Back to homepage",
+      "intro": "These terms govern the use of the {{BRAND_NAME}} website, a service line of Producción Técnica S.A.S., NIT {{LEGAL_NIT}}. By browsing this site you accept these terms.",
+      "sections": [
+        {
+          "h": "1. Purpose of the site",
+          "p": "This site is exclusively informational and commercial in purpose: to present technical production services for proms and quinceañeras and to facilitate contact with the Company. It is not a sales platform and does not allow online payments."
+        },
+        {
+          "h": "2. Quotes",
+          "p": "Information about packages, contents and prices published on this site is <strong>indicative and does not constitute a binding commercial offer</strong>. Final figures, service scope and applicable conditions are established solely in the formal quote and in the contract signed between the parties."
+        },
+        {
+          "h": "3. Availability and bookings",
+          "p": "Date availability is subject to confirmation. No request submitted through this site constitutes a booking. A booking is only completed upon signature of the contract and payment of the agreed deposit, under the conditions stated in the quote."
+        },
+        {
+          "h": "4. Intellectual property",
+          "p": "The texts, images, designs, trademarks and other contents of this site are the property of Producción Técnica S.A.S. or are used with authorisation. Their reproduction, distribution or modification without prior written authorisation is prohibited."
+        },
+        {
+          "h": "5. Third-party content",
+          "p": "This site may contain links to external platforms (WhatsApp, Instagram). The Company neither controls nor is responsible for the content, privacy policies or practices of those third parties."
+        },
+        {
+          "h": "6. Limitation of liability",
+          "p": "The Company endeavours to keep published information accurate and up to date, but does not guarantee that the site will be free of errors or interruptions. It shall in no case be liable for damages arising from the use or inability to use the site, except where the law does not permit such limitation."
+        },
+        {
+          "h": "7. Governing law and jurisdiction",
+          "p": "These terms are governed by the laws of the Republic of Colombia. Any dispute shall be submitted to the competent courts of the city of Bogotá D.C."
+        },
+        {
+          "h": "8. Contact",
+          "p": "For any query about these terms you may write to <strong>{{EMAIL}}</strong> or via WhatsApp at <strong>{{WA_DISPLAY}}</strong>."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+/* ============================================================
+   Hero
+   ============================================================ */
+
+/* ---------- HERO ---------- */
+.hero{
+  position:relative;
+  min-height:100svh;
+  display:flex;align-items:center;
+  padding-block:8rem 4rem;
+  overflow:hidden;
+  isolation:isolate;
+}
+
+/* Capa de luces — TODO CSS, sin imágenes externas.
+   REEMPLAZAR (opcional): poner aquí un <video> a sangre de un evento real.
+   Ver comentario "VIDEO HERO" en el HTML. */
+.beams{position:absolute;inset:-20%;z-index:-3;filter:blur(70px);opacity:.85}
+.beam{position:absolute;border-radius:50%;mix-blend-mode:screen}
+/* Respaldo en CSS por si no hay WebGL. Desaturado en la misma medida
+   que el shader: antes eran manchas de neón a 85% de opacidad. */
+.beam.b1{width:60vmax;height:60vmax;left:-14%;top:-18%;background:radial-gradient(circle,rgba(110,92,216,.42),transparent 64%);animation:drift1 34s var(--ease) infinite alternate}
+.beam.b2{width:52vmax;height:52vmax;right:-12%;top:2%;background:radial-gradient(circle,rgba(194,84,120,.30),transparent 64%);animation:drift2 41s var(--ease) infinite alternate}
+.beam.b3{width:46vmax;height:46vmax;left:22%;bottom:-24%;background:radial-gradient(circle,rgba(143,196,214,.20),transparent 66%);animation:drift3 29s var(--ease) infinite alternate}
+.beam.b4{width:30vmax;height:30vmax;right:20%;bottom:-10%;background:radial-gradient(circle,rgba(220,201,166,.16),transparent 68%);animation:drift1 47s var(--ease) infinite alternate-reverse}
+@keyframes drift1{to{transform:translate3d(8%,10%,0) scale(1.18)}}
+@keyframes drift2{to{transform:translate3d(-11%,7%,0) scale(1.1)}}
+@keyframes drift3{to{transform:translate3d(9%,-9%,0) scale(1.22)}}
+
+/* Haces de tarima */
+.spots{position:absolute;inset:0;z-index:-2;overflow:hidden;opacity:.5}
+.spot{
+  position:absolute;top:-40%;width:24vmax;height:150%;
+  background:linear-gradient(180deg,rgba(255,255,255,.13),transparent 68%);
+  filter:blur(28px);
+  transform-origin:top center;
+}
+.spot.s1{left:8%;transform:rotate(15deg);animation:sway 11s ease-in-out infinite alternate}
+.spot.s2{left:46%;transform:rotate(-8deg);animation:sway 14s ease-in-out infinite alternate-reverse}
+.spot.s3{right:10%;transform:rotate(-19deg);animation:sway 9s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(4deg) scaleY(1.06)}}
+
+/* Grano + viñeta */
+.grain{
+  position:absolute;inset:0;z-index:-1;pointer-events:none;
+  opacity:.4;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(120% 80% at 50% 0%, transparent 40%, rgba(6,5,10,.72) 100%),
+    linear-gradient(180deg, rgba(6,5,10,.55) 0%, transparent 22%, transparent 62%, var(--ink) 100%);
+}
+
+.hero-in{position:relative;z-index:2;width:100%}
+.hero h1{margin-bottom:1.75rem;max-width:15ch}
+.hero .lede{max-width:46ch;margin-bottom:2.5rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.85rem;margin-bottom:3rem}
+.hero-ctas .btn{flex:1 1 auto;min-width:min(100%,15rem)}
+@media(min-width:600px){.hero-ctas .btn{flex:0 0 auto}}
+
+.hero-meta{
+  display:flex;flex-wrap:wrap;gap:.6rem 2rem;
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted-2);
+  padding-top:1.75rem;border-top:1px solid var(--line-soft);
+}
+.hero-meta span{display:flex;align-items:center;gap:.5rem}
+.dot{width:4px;height:4px;border-radius:50%;background:var(--champagne);opacity:.75;flex:none}
+
+.scroll-cue{
+  position:absolute;bottom:1.75rem;left:50%;transform:translateX(-50%);
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-2);
+  display:flex;flex-direction:column;align-items:center;gap:.6rem;z-index:2;
+}
+.scroll-cue i{display:block;width:1px;height:38px;background:linear-gradient(180deg,var(--muted-2),transparent);animation:cue 2.4s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.35);transform-origin:top;opacity:.4}50%{transform:scaleY(1);transform-origin:top;opacity:1}}
+@media(max-height:680px){.scroll-cue{display:none}}

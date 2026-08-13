@@ -1,0 +1,19 @@
+[build]
+  command = "npm run build:prod"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Las cabeceras y el 404 salen de src/_headers y src/404.html,
+# que el build copia a dist/. Netlify los toma automáticamente.
+
+[[redirects]]
+  from = "/whatsapp"
+  to = "https://wa.me/57XXXXXXXXXX?text=Hola%2C%20quiero%20cotizar%20mi%20prom%2Fquince%20%F0%9F%8E%89"
+  status = 302
+  force = true
+
+# Atajo cómodo para poner en flyers, stickers o el perfil de Instagram:
+# tudominio.com/whatsapp abre el chat directamente.
+# RECORDAR: actualizar el número aquí también al configurarlo en site.config.json.

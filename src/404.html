@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="{{LANG}}" data-wa="{{WA_NUMBER}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#08080C">
+<title>{{t.notFound.titleA}} · {{BRAND_NAME}}</title>
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238FC4D6'/%3E%3Cstop offset='.55' stop-color='%236E5CD8'/%3E%3Cstop offset='1' stop-color='%23C25478'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2308080C'/%3E%3Cpath d='M16 4 L25 28 H7 Z' fill='url(%23g)'/%3E%3C/svg%3E">
+<style>
+  .nf{min-height:100svh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;isolation:isolate}
+  .nf::before{content:"";position:absolute;inset:0;z-index:-1;
+    background:radial-gradient(60% 60% at 50% 35%,rgba(110,92,216,.2),transparent 66%),
+               radial-gradient(50% 50% at 75% 70%,rgba(194,84,120,.13),transparent 66%)}
+  .nf-in{padding:var(--pad);max-width:36rem}
+  .nf .code{font-family:var(--mono);font-size:.68rem;letter-spacing:.26em;text-transform:uppercase;color:var(--muted-2);margin-bottom:1.5rem}
+  .nf h1{margin-bottom:1.25rem}
+  .nf p{color:var(--muted);margin-bottom:2.5rem}
+  .nf .btns{display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+</style>
+</head>
+<body>
+  <main class="nf">
+    <div class="nf-in">
+      <p class="code">{{t.notFound.code}}</p>
+      <h1 class="display h-lg">{{t.notFound.titleA}}<br><span class="grad italic">{{t.notFound.titleEm}}</span></h1>
+      <p>{{t.notFound.text}}</p>
+      <div class="btns">
+        <a class="btn btn-primary" href="/">{{t.notFound.home}}</a>
+        <a class="btn btn-ghost" href="{{WA_LINK}}" target="_blank" rel="noopener">{{t.notFound.wa}}</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

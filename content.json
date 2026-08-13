@@ -1,0 +1,1193 @@
+{
+  "_comment": "TODO el texto del sitio, en español e inglés. Cambiar aquí y ejecutar `npm run build`. Las listas (servicios, paquetes, preguntas, testimonios, galería) se pueden alargar o acortar libremente: el build genera el HTML a partir de este archivo. Los datos de contacto, precios y marca NO están aquí — viven en site.config.json.",
+  "es": {
+    "label": "Español",
+    "meta": {
+      "title": "{{BRAND_NAME}} — Proms y Quinceañeras en Bogotá | Producción de eventos profesional",
+      "description": "Producción técnica profesional para proms y quinceañeras en Bogotá: sonido de concierto, iluminación, pantallas LED y tarima. Una línea de Producción Técnica SAS. Cotiza por WhatsApp.",
+      "keywords": "produccion de eventos Bogota, proms Bogota, fiesta de grado 11, quinceañeras Bogota, alquiler sonido y luces, pantallas LED eventos, tarima escenario Bogota",
+      "ogTitle": "{{BRAND_NAME}} — Tu prom. Tus quince. Producidos como un gran concierto.",
+      "ogDescription": "La calidad de producción de un gran evento profesional, ahora para tu prom o tus quince. Una línea de Producción Técnica SAS, Bogotá.",
+      "ogImageAlt": "Montaje de tarima con pantallas LED e iluminación en un evento nocturno"
+    },
+    "a11y": {
+      "skip": "Saltar al contenido",
+      "home": "{{BRAND_NAME}} — inicio",
+      "mainNav": "Navegación principal",
+      "sectionIndex": "Índice de secciones",
+      "langLabel": "Idioma",
+      "waAria": "Cotizar por WhatsApp",
+      "galleryAria": "Galería ampliada",
+      "close": "Cerrar",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "zoom": "Ampliar"
+    },
+    "nav": {
+      "byline": "by Producción Técnica SAS",
+      "links": [
+        {
+          "href": "#servicios",
+          "text": "Servicios"
+        },
+        {
+          "href": "#paquetes",
+          "text": "Paquetes"
+        },
+        {
+          "href": "#proceso",
+          "text": "Cómo funciona"
+        },
+        {
+          "href": "#galeria",
+          "text": "Galería"
+        },
+        {
+          "href": "#faq",
+          "text": "Preguntas"
+        }
+      ],
+      "cta": "Cotizar"
+    },
+    "rail": [
+      {
+        "href": "#top",
+        "text": "Inicio"
+      },
+      {
+        "href": "#servicios",
+        "text": "Servicios"
+      },
+      {
+        "href": "#paquetes",
+        "text": "Paquetes"
+      },
+      {
+        "href": "#proceso",
+        "text": "Proceso"
+      },
+      {
+        "href": "#galeria",
+        "text": "Galería"
+      },
+      {
+        "href": "#porque",
+        "text": "Por qué"
+      },
+      {
+        "href": "#equipo",
+        "text": "Equipo"
+      },
+      {
+        "href": "#faq",
+        "text": "Preguntas"
+      },
+      {
+        "href": "#contacto",
+        "text": "Contacto"
+      }
+    ],
+    "wa": {
+      "text": "Cotizar",
+      "message": "Hola, quiero cotizar mi prom/quince 🎉",
+      "messagePlan": "Hola, me interesa el paquete {plan} para mi evento 🎉"
+    },
+    "hero": {
+      "eyebrow": "Proms &amp; Quinceañeras · Bogotá",
+      "titleA": "Tu prom.",
+      "titleB": "Tus quince.",
+      "titleEm": "Producidos",
+      "titleC": "como un gran concierto.",
+      "lede": "Sonido, luces y pantallas LED de nivel profesional — los mismos equipos con los que se montan eventos grandes en Bogotá, ahora para la noche más importante del año.",
+      "cta1": "Cotiza por WhatsApp",
+      "cta2": "Ver paquetes",
+      "meta": [
+        "Equipos propios, no subcontratados",
+        "Montaje profesional incluido",
+        "Respaldo de Producción Técnica SAS"
+      ],
+      "scroll": "Scroll"
+    },
+    "backing": {
+      "seal": "Una línea de Producción Técnica SAS",
+      "titleA": "No somos nuevos.",
+      "titleEm": "Solo es nueva",
+      "titleB": "la fiesta.",
+      "lede": "Producción Técnica SAS lleva <strong>{{YEARS_COPY}}</strong> montando eventos corporativos e institucionales en Bogotá. Los mismos equipos, los mismos técnicos y los mismos estándares que usamos en un evento de empresa son los que llegan a tu prom o a tus quince.",
+      "values": [
+        {
+          "icon": "screen",
+          "title": "Equipos propios",
+          "text": "Pantallas LED, sonido e iluminación de nuestro inventario. No dependemos de terceros ni de lo que consiga un intermediario a última hora."
+        },
+        {
+          "icon": "wrench",
+          "title": "Montaje profesional",
+          "text": "Técnicos con experiencia en eventos grandes. Llegamos con tiempo, probamos todo antes y nos quedamos durante el evento."
+        },
+        {
+          "icon": "shield",
+          "title": "Cumplimiento y respaldo",
+          "text": "Empresa constituida, con contrato, factura y responsable a cargo. Tranquilidad para el comité de padres y para la familia."
+        }
+      ]
+    },
+    "marquee": [
+      "Sonido de concierto",
+      "Pantallas LED",
+      "Iluminación de escenario",
+      "Tarima profesional",
+      "Hora loca",
+      "DJ en vivo",
+      "Montaje impecable",
+      "Bogotá"
+    ],
+    "services": {
+      "eyebrow": "Servicios",
+      "titleA": "Todo lo que hace",
+      "titleB": "que una noche",
+      "titleEm": "se sienta",
+      "titleC": "grande.",
+      "items": [
+        {
+          "icon": "speaker",
+          "title": "Sonido profesional",
+          "text": "Line array y sistemas de refuerzo con cobertura pareja en todo el salón. Que se escuche igual de bien adelante que en la última mesa — y sin que reviente."
+        },
+        {
+          "icon": "bulb",
+          "title": "Iluminación y ambientación",
+          "text": "Cabezas móviles, wash de color, haces y efectos sincronizados con la música. La diferencia entre un salón con luz y un salón que se siente un concierto."
+        },
+        {
+          "icon": "screen",
+          "title": "Pantallas LED",
+          "text": "Para el video de la promoción, las fotos del curso, el saludo sorpresa o el contenido en vivo. Brillo real, se ve incluso con luz encendida."
+        },
+        {
+          "icon": "stage",
+          "title": "Tarima y escenario",
+          "text": "Estructura modular con faldón y accesos seguros. Para la entrada, el vals, la presentación del grupo o el momento de las fotos."
+        },
+        {
+          "icon": "disc",
+          "title": "DJ y hora loca",
+          "text": "DJ con equipo propio y repertorio armado con ustedes. Hora loca con utilería, CO₂ y animación para el momento en que la fiesta se prende de verdad."
+        },
+        {
+          "icon": "plan",
+          "title": "Diseño del montaje",
+          "text": "Antes del evento definimos contigo dónde va todo según el salón: tarima, pantallas, pista y flujo de la gente. Sin improvisar el mismo día."
+        }
+      ]
+    },
+    "packages": {
+      "eyebrow": "Paquetes",
+      "titleA": "Tres formas de",
+      "titleEm": "hacerlo bien.",
+      "lede": "Armados para eventos de <strong>100 a 150 personas</strong>. Todos incluyen transporte, montaje, prueba previa y técnico presente durante la fiesta.",
+      "from": "Desde",
+      "cta": "Cotizar {plan}",
+      "featured": "El más pedido",
+      "plans": [
+        {
+          "name": "Esencial",
+          "for": "Lo necesario, bien hecho",
+          "price": "{{PRICE_ESENCIAL}}",
+          "featured": false,
+          "items": [
+            "Sonido profesional para 100–150 personas",
+            "Iluminación ambiental de color",
+            "DJ con equipo propio",
+            "Micrófono inalámbrico para discursos",
+            "Montaje, prueba previa y técnico en sitio",
+            "Transporte dentro de Bogotá"
+          ]
+        },
+        {
+          "name": "Completo",
+          "for": "El equilibrio perfecto",
+          "price": "{{PRICE_COMPLETO}}",
+          "featured": true,
+          "items": [
+            "<strong>Todo lo del paquete Esencial</strong>",
+            "Pantalla LED para video y fotos",
+            "Iluminación con cabezas móviles y efectos",
+            "Tarima modular con faldón",
+            "Hora loca con utilería y animación",
+            "Diseño del montaje según el salón"
+          ]
+        },
+        {
+          "name": "Premium",
+          "for": "Producción de concierto",
+          "price": "{{PRICE_PREMIUM}}",
+          "featured": false,
+          "items": [
+            "<strong>Todo lo del paquete Completo</strong>",
+            "Pantalla LED de mayor formato",
+            "Diseño de luces programado por momentos",
+            "Efectos especiales (CO₂, chispas frías)",
+            "Cobertura de foto y video del evento",
+            "Coordinador dedicado desde la reserva"
+          ]
+        }
+      ],
+      "note": "<strong>Nota para revisión interna:</strong> el contenido de cada paquete es una <em>propuesta base</em> construida a partir del brief. Confirmar con operaciones qué entra realmente en cada nivel y los precios desde, antes de publicar. Todos los paquetes se pueden ajustar al salón y al presupuesto del curso."
+    },
+    "steps": {
+      "eyebrow": "Cómo funciona",
+      "titleA": "De un mensaje",
+      "titleB": "a",
+      "titleEm": "la mejor noche.",
+      "label": "Paso",
+      "items": [
+        {
+          "title": "Cotizas por WhatsApp",
+          "text": "Nos escribes con la fecha, el salón y cuántos van. Te respondemos con opciones claras y sin letra menuda."
+        },
+        {
+          "title": "Diseñamos tu evento",
+          "text": "Definimos juntos el montaje según el salón: dónde va la tarima, las pantallas, la pista. Y armamos el repertorio."
+        },
+        {
+          "title": "Montaje profesional",
+          "text": "Llegamos con anticipación, montamos y probamos todo. Cuando llegan los invitados, ya está listo y sonando."
+        },
+        {
+          "title": "Tu noche perfecta",
+          "text": "Un técnico se queda durante todo el evento operando luces y sonido. Ustedes solo se preocupan por disfrutar."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Galería",
+      "titleA": "Cómo se ve",
+      "titleB": "cuando",
+      "titleEm": "está montado.",
+      "note": "Las imágenes actuales son ilustraciones de relleno. Reemplazar por fotos reales manteniendo la proporción: 4–6 horizontales del montaje, 2–3 verticales (9:16) para historias y un clip de 8–12 segundos del momento de mayor energía.",
+      "items": [
+        {
+          "file": "escenario-general",
+          "ratio": "169",
+          "wide": true,
+          "type": "prom",
+          "caption": "Montaje completo · Prom",
+          "alt": "Vista general de un montaje con tarima, pantalla LED encendida y público"
+        },
+        {
+          "file": "iluminacion",
+          "ratio": "11",
+          "wide": false,
+          "type": "ambos",
+          "caption": "Iluminación en vivo",
+          "alt": "Cabezas móviles proyectando haces de luz sobre el público"
+        },
+        {
+          "file": "publico",
+          "ratio": "11",
+          "wide": false,
+          "type": "prom",
+          "caption": "Pista · Hora loca",
+          "alt": "Público con los brazos en alto durante la hora loca"
+        },
+        {
+          "file": "consola",
+          "ratio": "11",
+          "wide": false,
+          "type": "ambos",
+          "caption": "Operación técnica",
+          "alt": "Consola de sonido con faders durante la operación del evento"
+        },
+        {
+          "file": "pantalla-led",
+          "ratio": "11",
+          "wide": false,
+          "type": "quince",
+          "caption": "Pantalla LED · Quinceañera",
+          "alt": "Pantalla LED de gran formato reproduciendo contenido"
+        },
+        {
+          "file": "ambiente",
+          "ratio": "169",
+          "wide": true,
+          "type": "quince",
+          "caption": "Ambiente · Salón",
+          "alt": "Ambiente general del salón con haces de luz y humo"
+        },
+        {
+          "file": "vertical",
+          "ratio": "916",
+          "wide": false,
+          "type": "quince",
+          "caption": "Entrada · Vals",
+          "alt": "Plano vertical de la entrada con haces de luz"
+        },
+        {
+          "file": "iluminacion",
+          "ratio": "11",
+          "wide": false,
+          "type": "prom",
+          "caption": "Diseño de luces",
+          "alt": "Diseño de iluminación programado por momentos"
+        }
+      ],
+      "filters": [
+        {
+          "k": "todos",
+          "t": "Todos"
+        },
+        {
+          "k": "prom",
+          "t": "Proms"
+        },
+        {
+          "k": "quince",
+          "t": "Quinceañeras"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Por qué nosotros",
+      "titleA": "La diferencia",
+      "titleB": "se nota",
+      "titleEm": "esa noche.",
+      "lede": "Contratar producción para un prom o unos quince suele ser una apuesta. Esta es la diferencia entre una empresa montada y un proveedor informal.",
+      "headUs": "Con {{BRAND_NAME}}",
+      "headThem": "Con un proveedor informal",
+      "rows": [
+        {
+          "us": "Equipos propios, revisados y de nivel profesional",
+          "them": "Equipos alquilados de terceros, sin saber en qué estado llegan"
+        },
+        {
+          "us": "Técnicos con experiencia en eventos grandes",
+          "them": "Personal que cambia según la fecha"
+        },
+        {
+          "us": "Montaje con anticipación y prueba antes de abrir puertas",
+          "them": "Montaje sobre la hora, probando mientras llega la gente"
+        },
+        {
+          "us": "Empresa constituida: contrato, factura y un responsable",
+          "them": "Acuerdo de palabra y un número de celular"
+        },
+        {
+          "us": "Instalación segura: estructuras, cableado y cargas",
+          "them": "Improvisación con extensiones y estructuras prestadas"
+        },
+        {
+          "us": "Respaldo de Producción Técnica SAS",
+          "them": "Sin respaldo si algo sale mal"
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Testimonios",
+      "titleA": "Lo que dicen",
+      "titleEm": "después.",
+      "badge": "Ejemplo · reemplazar",
+      "note": "Recomendación: pedir la reseña por WhatsApp entre 24 y 72 horas después del evento, con autorización escrita para publicarla con nombre y colegio.",
+      "items": [
+        {
+          "quote": "Espacio para la reseña de un comité de padres. Idealmente que mencione el cumplimiento en el montaje y la tranquilidad durante la noche.",
+          "name": "[Nombre pendiente]",
+          "role": "Comité de padres · [Colegio] · [Año]"
+        },
+        {
+          "quote": "Espacio para la reseña de una familia de quinceañera. Idealmente que hable de cómo se vio el salón y de la reacción de los invitados.",
+          "name": "[Nombre pendiente]",
+          "role": "Familia · Quinceañera · [Año]"
+        },
+        {
+          "quote": "Espacio para la reseña de un estudiante o de la protagonista. Idealmente que transmita la emoción del momento y la calidad del sonido y las luces.",
+          "name": "[Nombre pendiente]",
+          "role": "Promoción [Año] · [Colegio]"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "titleA": "Lo que siempre",
+      "titleEm": "nos preguntan.",
+      "items": [
+        {
+          "q": "¿Atienden en toda Bogotá?",
+          "a": "Sí, cubrimos toda la ciudad. El transporte dentro de Bogotá va incluido en los paquetes. Para eventos en municipios cercanos (Chía, Cajicá, La Calera, Sopó y alrededores) también vamos, con un costo adicional de desplazamiento que te confirmamos al cotizar."
+        },
+        {
+          "q": "¿Desde cuántos invitados trabajan?",
+          "a": "Los tres paquetes están diseñados para eventos de 100 a 150 personas, que es el tamaño típico de un prom de curso o unos quince. Para grupos más pequeños o más grandes ajustamos el montaje y la cotización — escríbenos y lo calculamos sobre tu número real de invitados."
+        },
+        {
+          "q": "¿Con cuánta anticipación hay que reservar?",
+          "a": "Entre más pronto, mejor. <strong>Octubre y noviembre son los meses de mayor demanda</strong> por la temporada de grados, y los fines de semana se llenan primero. Si tu evento es en esa temporada, lo ideal es reservar con dos o tres meses de anticipación. Para otras fechas, con un mes suele ser suficiente — pero siempre conviene confirmar disponibilidad apenas tengan la fecha del salón."
+        },
+        {
+          "q": "¿Se puede personalizar el paquete?",
+          "a": "Claro. Los paquetes son un punto de partida, no una camisa de fuerza. Puedes sumar pantalla, quitar hora loca, cambiar el tamaño de la tarima o ajustar el montaje según cómo sea el salón y cuánto tenga disponible el curso. Nos dices tu presupuesto y armamos la mejor combinación posible dentro de él."
+        },
+        {
+          "q": "¿Qué incluye exactamente el montaje?",
+          "a": "Incluye el transporte de los equipos, la instalación completa, el cableado ordenado y asegurado, la prueba de sonido y luces antes de que lleguen los invitados, y el desmontaje al terminar. Además, un técnico se queda durante todo el evento operando el sistema — no dejamos los equipos solos ni encargados a alguien de la fiesta."
+        },
+        {
+          "q": "¿Cómo es el pago y qué garantías hay?",
+          "a": "<em>[Pendiente de definir con el área comercial:</em> porcentaje de anticipo, formas de pago aceptadas, política de cancelación y plazos.<em>]</em> En todos los casos se firma contrato y se expide factura a nombre de Producción Técnica SAS, que es la empresa que respalda el servicio."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Hablemos",
+      "titleA": "Cuéntanos",
+      "titleB": "de tu noche.",
+      "titleEm": "Nosotros la montamos.",
+      "lede": "Escríbenos por WhatsApp con la fecha y el salón. Te respondemos con una cotización clara, sin compromiso y sin letra menuda.",
+      "waLabel": "WhatsApp · Respuesta rápida",
+      "igLabel": "Instagram · Mira los montajes",
+      "areaLabel": "Cobertura",
+      "areaValue": "Bogotá y alrededores",
+      "form": {
+        "name": "Tu nombre",
+        "namePh": "Ej: María Fernanda",
+        "type": "Tipo de evento",
+        "typeOptions": [
+          "Prom (grado 11°)",
+          "Quinceañera",
+          "Otro"
+        ],
+        "date": "Fecha del evento",
+        "phone": "Tu WhatsApp",
+        "phonePh": "Ej: 300 123 4567",
+        "guests": "N.º de invitados",
+        "guestsPh": "Ej: 120",
+        "package": "Paquete de interés",
+        "packageOptions": [
+          "Aún no sé",
+          "Esencial",
+          "Completo",
+          "Premium"
+        ],
+        "message": "Cuéntanos del salón o lo que tengas en mente",
+        "messagePh": "Ej: es en un salón cerrado en el norte, queremos pantalla para el video de la promoción…",
+        "honeypot": "No llenar este campo",
+        "submit": "Enviar solicitud",
+        "privacy": "Te respondemos por WhatsApp. Usamos tus datos únicamente para responder tu solicitud.",
+        "msgIntro": "¡Hola! Quiero cotizar mi evento 🎉",
+        "msgName": "Nombre",
+        "msgType": "Tipo",
+        "msgPhone": "Teléfono",
+        "msgDate": "Fecha",
+        "msgGuests": "Invitados",
+        "msgPackage": "Paquete de interés",
+        "errName": "Por favor escribe tu nombre para poder responderte.",
+        "errNoWa": "Falta configurar el número de WhatsApp.",
+        "sending": "Enviando…",
+        "ok": "¡Listo! Recibimos tu solicitud y te escribimos muy pronto.",
+        "fail": "No pudimos enviar el formulario. Te abrimos WhatsApp para que no pierdas el mensaje.",
+        "botOk": "¡Gracias! Te contactamos pronto.",
+        "budget": "Rango de presupuesto",
+        "budgetOptions": [
+          "Prefiero no decirlo aún",
+          "Hasta $3.000.000",
+          "$3.000.000 – $6.000.000",
+          "$6.000.000 – $10.000.000",
+          "Más de $10.000.000"
+        ],
+        "channel": "¿Cómo prefieres que te contactemos?",
+        "channelOptions": [
+          "WhatsApp",
+          "Llamada telefónica",
+          "Correo electrónico"
+        ],
+        "msgBudget": "Presupuesto",
+        "msgChannel": "Contacto preferido",
+        "consent": "Autorizo el tratamiento de mis datos personales conforme a la <a href=\"/privacidad/\" target=\"_blank\" rel=\"noopener\">Política de Tratamiento de Datos</a>.",
+        "consentMinor": "Si eres menor de 18 años, pide a tu madre, padre o acudiente que diligencie este formulario.",
+        "errConsent": "Para enviar la solicitud necesitas autorizar el tratamiento de tus datos."
+      }
+    },
+    "footer": {
+      "tagline": "Producción técnica para proms y quinceañeras en Bogotá. Una línea de Producción Técnica SAS.",
+      "navTitle": "Navegación",
+      "contactTitle": "Contacto",
+      "legal": "© {year} Producción Técnica SAS · NIT {{LEGAL_NIT}} · Bogotá, Colombia",
+      "terms": "Términos",
+      "privacy": "Privacidad",
+      "legalLinks": [
+        {
+          "href": "/privacidad/",
+          "t": "Política de datos"
+        },
+        {
+          "href": "/terminos/",
+          "t": "Términos"
+        }
+      ]
+    },
+    "notFound": {
+      "code": "Error 404",
+      "titleA": "Esta página",
+      "titleEm": "no existe.",
+      "text": "Puede que el enlace esté roto o que la hayamos movido. Volvamos a donde sí está todo.",
+      "home": "Ir al inicio",
+      "wa": "Escribir por WhatsApp"
+    },
+    "team": {
+      "eyebrow": "Equipo",
+      "titleA": "Detrás de",
+      "titleEm": "cada montaje.",
+      "lede": "Contratar producción es contratar personas. Estas son las que van a estar en tu evento.",
+      "note": "⚠️ Datos de relleno. Reemplazar por los nombres, cargos y fotos reales del equipo — con autorización de cada persona para publicar su imagen.",
+      "members": [
+        {
+          "name": "[Nombre]",
+          "role": "Dirección de producción",
+          "bio": "[Breve reseña: años en el oficio y tipo de eventos que ha dirigido.]"
+        },
+        {
+          "name": "[Nombre]",
+          "role": "Jefe técnico · Sonido",
+          "bio": "[Breve reseña: formación técnica y montajes destacados.]"
+        },
+        {
+          "name": "[Nombre]",
+          "role": "Diseño de iluminación",
+          "bio": "[Breve reseña: enfoque de diseño y experiencia en escenarios.]"
+        },
+        {
+          "name": "[Nombre]",
+          "role": "Coordinación de eventos",
+          "bio": "[Breve reseña: rol en la relación con familias y comités.]"
+        }
+      ]
+    },
+    "cases": {
+      "eyebrow": "Casos",
+      "titleA": "Lo que hemos",
+      "titleEm": "montado.",
+      "note": "⚠️ Cifras pendientes. No inventar: pedir a operaciones los números reales de eventos ya ejecutados y reemplazar cada [___]. Un dato falso aquí destruye la confianza que construye el resto de la página.",
+      "items": [
+        {
+          "n": "[___]",
+          "unit": "asistentes",
+          "label": "Prom de colegio",
+          "text": "[Ciudad o localidad] · [Mes y año]. [Qué se montó: metros de tarima, pantallas, potencia de sonido.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "eventos",
+          "label": "Temporada oct–nov",
+          "text": "[Año]. [Cuántos eventos se ejecutaron en la temporada alta y con qué equipo.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "horas",
+          "label": "Montaje más grande",
+          "text": "[Descripción del montaje de mayor complejidad y en cuánto tiempo se ejecutó.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "años",
+          "label": "De operación",
+          "text": "[Ver nota del README sobre la fecha de constitución antes de completar este dato.]"
+        }
+      ]
+    }
+  },
+  "en": {
+    "label": "English",
+    "meta": {
+      "title": "{{BRAND_NAME}} — Proms & Quinceañeras in Bogotá | Professional event production",
+      "description": "Professional technical production for proms and quinceañeras in Bogotá: concert-grade sound, lighting, LED screens and staging. A line by Producción Técnica SAS. Get a quote on WhatsApp.",
+      "keywords": "event production Bogota, prom Bogota, senior prom, quinceanera Bogota, sound and lighting rental, LED screens events, stage rental Bogota",
+      "ogTitle": "{{BRAND_NAME}} — Your prom. Your quince. Produced like a real concert.",
+      "ogDescription": "The production quality of a large professional event, now for your prom or your quince. A line by Producción Técnica SAS, Bogotá.",
+      "ogImageAlt": "Stage setup with LED screens and lighting at a night event"
+    },
+    "a11y": {
+      "skip": "Skip to content",
+      "home": "{{BRAND_NAME}} — home",
+      "mainNav": "Main navigation",
+      "sectionIndex": "Section index",
+      "langLabel": "Language",
+      "waAria": "Get a quote on WhatsApp",
+      "galleryAria": "Expanded gallery",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "zoom": "Expand"
+    },
+    "nav": {
+      "byline": "by Producción Técnica SAS",
+      "links": [
+        {
+          "href": "#servicios",
+          "text": "Services"
+        },
+        {
+          "href": "#paquetes",
+          "text": "Packages"
+        },
+        {
+          "href": "#proceso",
+          "text": "How it works"
+        },
+        {
+          "href": "#galeria",
+          "text": "Gallery"
+        },
+        {
+          "href": "#faq",
+          "text": "FAQ"
+        }
+      ],
+      "cta": "Get a quote"
+    },
+    "rail": [
+      {
+        "href": "#top",
+        "text": "Home"
+      },
+      {
+        "href": "#servicios",
+        "text": "Services"
+      },
+      {
+        "href": "#paquetes",
+        "text": "Packages"
+      },
+      {
+        "href": "#proceso",
+        "text": "Process"
+      },
+      {
+        "href": "#galeria",
+        "text": "Gallery"
+      },
+      {
+        "href": "#porque",
+        "text": "Why us"
+      },
+      {
+        "href": "#equipo",
+        "text": "Team"
+      },
+      {
+        "href": "#faq",
+        "text": "FAQ"
+      },
+      {
+        "href": "#contacto",
+        "text": "Contact"
+      }
+    ],
+    "wa": {
+      "text": "Quote",
+      "message": "Hi! I'd like a quote for my prom/quince 🎉",
+      "messagePlan": "Hi! I'm interested in the {plan} package for my event 🎉"
+    },
+    "hero": {
+      "eyebrow": "Proms &amp; Quinceañeras · Bogotá",
+      "titleA": "Your prom.",
+      "titleB": "Your quince.",
+      "titleEm": "Produced",
+      "titleC": "like a real concert.",
+      "lede": "Professional-grade sound, lighting and LED screens — the same equipment used for large events in Bogotá, now for the most important night of the year.",
+      "cta1": "Get a quote on WhatsApp",
+      "cta2": "See packages",
+      "meta": [
+        "Our own equipment, never subcontracted",
+        "Professional setup included",
+        "Backed by Producción Técnica SAS"
+      ],
+      "scroll": "Scroll"
+    },
+    "backing": {
+      "seal": "A line by Producción Técnica SAS",
+      "titleA": "We're not new.",
+      "titleEm": "Only the party",
+      "titleB": "is.",
+      "lede": "Producción Técnica SAS has spent <strong>{{YEARS_COPY}}</strong> producing corporate and institutional events in Bogotá. The same equipment, the same technicians and the same standards we bring to a corporate event are what show up at your prom or your quince.",
+      "values": [
+        {
+          "icon": "screen",
+          "title": "Our own equipment",
+          "text": "LED screens, sound and lighting from our own inventory. We don't depend on third parties or on whatever a middleman finds at the last minute."
+        },
+        {
+          "icon": "wrench",
+          "title": "Professional setup",
+          "text": "Technicians experienced in large events. We arrive early, test everything beforehand and stay throughout the event."
+        },
+        {
+          "icon": "shield",
+          "title": "Accountability and backing",
+          "text": "A registered company, with a contract, an invoice and someone responsible. Peace of mind for the parents' committee and for the family."
+        }
+      ]
+    },
+    "marquee": [
+      "Concert sound",
+      "LED screens",
+      "Stage lighting",
+      "Professional staging",
+      "Hora loca",
+      "Live DJ",
+      "Flawless setup",
+      "Bogotá"
+    ],
+    "services": {
+      "eyebrow": "Services",
+      "titleA": "Everything that makes",
+      "titleB": "a night",
+      "titleEm": "feel",
+      "titleC": "big.",
+      "items": [
+        {
+          "icon": "speaker",
+          "title": "Professional sound",
+          "text": "Line array and reinforcement systems with even coverage across the whole venue. It sounds as good at the back table as it does up front — without distorting."
+        },
+        {
+          "icon": "bulb",
+          "title": "Lighting and atmosphere",
+          "text": "Moving heads, colour wash, beams and effects synced to the music. The difference between a lit room and a room that feels like a concert."
+        },
+        {
+          "icon": "screen",
+          "title": "LED screens",
+          "text": "For the class video, the year's photos, the surprise message or live content. Real brightness — visible even with the lights on."
+        },
+        {
+          "icon": "stage",
+          "title": "Stage and platform",
+          "text": "Modular structure with skirting and safe access. For the entrance, the waltz, the band's set or the photo moment."
+        },
+        {
+          "icon": "disc",
+          "title": "DJ and hora loca",
+          "text": "A DJ with their own gear and a setlist built with you. Hora loca with props, CO₂ and hosting for the moment the party really takes off."
+        },
+        {
+          "icon": "plan",
+          "title": "Setup design",
+          "text": "Before the event we map out where everything goes based on the venue: stage, screens, dance floor and how people move. Nothing improvised on the day."
+        }
+      ]
+    },
+    "packages": {
+      "eyebrow": "Packages",
+      "titleA": "Three ways to",
+      "titleEm": "do it right.",
+      "lede": "Built for events of <strong>100 to 150 people</strong>. All include transport, setup, a pre-event test and a technician present throughout the party.",
+      "from": "From",
+      "cta": "Quote {plan}",
+      "featured": "Most requested",
+      "plans": [
+        {
+          "name": "Essential",
+          "for": "What you need, done right",
+          "price": "{{PRICE_ESENCIAL}}",
+          "featured": false,
+          "items": [
+            "Professional sound for 100–150 people",
+            "Ambient colour lighting",
+            "DJ with their own equipment",
+            "Wireless microphone for speeches",
+            "Setup, pre-event test and on-site technician",
+            "Transport within Bogotá"
+          ]
+        },
+        {
+          "name": "Complete",
+          "for": "The perfect balance",
+          "price": "{{PRICE_COMPLETO}}",
+          "featured": true,
+          "items": [
+            "<strong>Everything in the Essential package</strong>",
+            "LED screen for video and photos",
+            "Lighting with moving heads and effects",
+            "Modular stage with skirting",
+            "Hora loca with props and hosting",
+            "Setup designed around the venue"
+          ]
+        },
+        {
+          "name": "Premium",
+          "for": "Concert-level production",
+          "price": "{{PRICE_PREMIUM}}",
+          "featured": false,
+          "items": [
+            "<strong>Everything in the Complete package</strong>",
+            "Larger-format LED screen",
+            "Lighting design programmed by moment",
+            "Special effects (CO₂, cold sparks)",
+            "Photo and video coverage of the event",
+            "Dedicated coordinator from booking"
+          ]
+        }
+      ],
+      "note": "<strong>Internal review note:</strong> the contents of each package are a <em>working proposal</em> built from the brief. Confirm with operations what each tier actually includes, and the starting prices, before publishing. All packages can be adjusted to the venue and the group's budget."
+    },
+    "steps": {
+      "eyebrow": "How it works",
+      "titleA": "From one message",
+      "titleB": "to",
+      "titleEm": "the best night.",
+      "label": "Step",
+      "items": [
+        {
+          "title": "You message us on WhatsApp",
+          "text": "Send us the date, the venue and how many people are coming. We reply with clear options and no fine print."
+        },
+        {
+          "title": "We design your event",
+          "text": "Together we define the setup for your venue: where the stage goes, the screens, the dance floor. And we build the setlist."
+        },
+        {
+          "title": "Professional setup",
+          "text": "We arrive early, install everything and test it. By the time guests walk in, it's ready and running."
+        },
+        {
+          "title": "Your perfect night",
+          "text": "A technician stays for the whole event operating lights and sound. All you have to do is enjoy it."
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "titleA": "What it looks like",
+      "titleB": "once",
+      "titleEm": "it's set up.",
+      "note": "The current images are placeholder illustrations. Replace with real photos keeping the aspect ratio: 4–6 landscape shots of the setup, 2–3 vertical (9:16) for stories, and an 8–12 second clip of the highest-energy moment.",
+      "items": [
+        {
+          "file": "escenario-general",
+          "ratio": "169",
+          "wide": true,
+          "type": "prom",
+          "caption": "Full setup · Prom",
+          "alt": "Wide view of a setup with stage, lit LED screen and audience"
+        },
+        {
+          "file": "iluminacion",
+          "ratio": "11",
+          "wide": false,
+          "type": "ambos",
+          "caption": "Lighting, live",
+          "alt": "Moving heads projecting light beams over the audience"
+        },
+        {
+          "file": "publico",
+          "ratio": "11",
+          "wide": false,
+          "type": "prom",
+          "caption": "Dance floor · Hora loca",
+          "alt": "Audience with arms raised during the hora loca"
+        },
+        {
+          "file": "consola",
+          "ratio": "11",
+          "wide": false,
+          "type": "ambos",
+          "caption": "Technical operation",
+          "alt": "Sound console with faders during the event"
+        },
+        {
+          "file": "pantalla-led",
+          "ratio": "11",
+          "wide": false,
+          "type": "quince",
+          "caption": "LED screen · Quinceañera",
+          "alt": "Large-format LED screen playing content"
+        },
+        {
+          "file": "ambiente",
+          "ratio": "169",
+          "wide": true,
+          "type": "quince",
+          "caption": "Atmosphere · Venue",
+          "alt": "Overall venue atmosphere with light beams and haze"
+        },
+        {
+          "file": "vertical",
+          "ratio": "916",
+          "wide": false,
+          "type": "quince",
+          "caption": "Entrance · Waltz",
+          "alt": "Vertical shot of the entrance with light beams"
+        },
+        {
+          "file": "iluminacion",
+          "ratio": "11",
+          "wide": false,
+          "type": "prom",
+          "caption": "Lighting design",
+          "alt": "Lighting design programmed by moment"
+        }
+      ],
+      "filters": [
+        {
+          "k": "todos",
+          "t": "All"
+        },
+        {
+          "k": "prom",
+          "t": "Proms"
+        },
+        {
+          "k": "quince",
+          "t": "Quinceañeras"
+        }
+      ]
+    },
+    "why": {
+      "eyebrow": "Why us",
+      "titleA": "The difference",
+      "titleB": "shows",
+      "titleEm": "that night.",
+      "lede": "Hiring production for a prom or a quince is usually a gamble. This is the difference between an established company and an informal supplier.",
+      "headUs": "With {{BRAND_NAME}}",
+      "headThem": "With an informal supplier",
+      "rows": [
+        {
+          "us": "Our own equipment, serviced and professional grade",
+          "them": "Third-party rentals, with no idea what condition they arrive in"
+        },
+        {
+          "us": "Technicians experienced in large events",
+          "them": "Staff that changes depending on the date"
+        },
+        {
+          "us": "Early setup and testing before doors open",
+          "them": "Last-minute setup, testing while guests arrive"
+        },
+        {
+          "us": "A registered company: contract, invoice and someone accountable",
+          "them": "A verbal agreement and a mobile number"
+        },
+        {
+          "us": "Safe installation: structures, cabling and load ratings",
+          "them": "Improvised extension cords and borrowed structures"
+        },
+        {
+          "us": "Backed by Producción Técnica SAS",
+          "them": "No recourse if something goes wrong"
+        }
+      ]
+    },
+    "testimonials": {
+      "eyebrow": "Testimonials",
+      "titleA": "What they say",
+      "titleEm": "afterwards.",
+      "badge": "Example · replace",
+      "note": "Recommendation: request the review over WhatsApp 24 to 72 hours after the event, with written permission to publish it with a name and school.",
+      "items": [
+        {
+          "quote": "Space for a review from a parents' committee. Ideally mentioning that the setup ran on schedule and the peace of mind during the night.",
+          "name": "[Name pending]",
+          "role": "Parents' committee · [School] · [Year]"
+        },
+        {
+          "quote": "Space for a review from a quinceañera's family. Ideally about how the venue looked and how guests reacted.",
+          "name": "[Name pending]",
+          "role": "Family · Quinceañera · [Year]"
+        },
+        {
+          "quote": "Space for a review from a student or the guest of honour. Ideally conveying the emotion of the moment and the quality of the sound and lighting.",
+          "name": "[Name pending]",
+          "role": "Class of [Year] · [School]"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Frequently asked",
+      "titleA": "What people",
+      "titleEm": "always ask.",
+      "items": [
+        {
+          "q": "Do you cover all of Bogotá?",
+          "a": "Yes, we cover the whole city, and transport within Bogotá is included in the packages. We also travel to nearby municipalities (Chía, Cajicá, La Calera, Sopó and surroundings) for an additional travel fee we confirm when quoting."
+        },
+        {
+          "q": "What's the minimum number of guests?",
+          "a": "All three packages are designed for events of 100 to 150 people, which is the typical size of a class prom or a quince. For smaller or larger groups we adjust the setup and the quote — message us and we'll calculate it based on your real guest count."
+        },
+        {
+          "q": "How far in advance should we book?",
+          "a": "The sooner the better. <strong>October and November are the busiest months</strong> because of graduation season, and weekends fill up first. If your event falls in that season, book two to three months ahead. For other dates a month is usually enough — but it's always worth checking availability as soon as you have the venue date."
+        },
+        {
+          "q": "Can the package be customised?",
+          "a": "Of course. The packages are a starting point, not a straitjacket. You can add a screen, drop the hora loca, change the stage size or adjust the setup based on the venue and what the group has available. Tell us your budget and we'll build the best combination within it."
+        },
+        {
+          "q": "What exactly does the setup include?",
+          "a": "It includes transporting the equipment, full installation, tidy and secured cabling, sound and lighting tests before guests arrive, and teardown afterwards. On top of that, a technician stays for the whole event operating the system — we never leave the equipment unattended or in the hands of someone at the party."
+        },
+        {
+          "q": "How does payment work and what guarantees are there?",
+          "a": "<em>[To be defined with the commercial team:</em> deposit percentage, accepted payment methods, cancellation policy and deadlines.<em>]</em> In every case a contract is signed and an invoice is issued under Producción Técnica SAS, the company backing the service."
+        }
+      ]
+    },
+    "contact": {
+      "eyebrow": "Let's talk",
+      "titleA": "Tell us",
+      "titleB": "about your night.",
+      "titleEm": "We'll build it.",
+      "lede": "Message us on WhatsApp with the date and the venue. We'll reply with a clear quote, no commitment and no fine print.",
+      "waLabel": "WhatsApp · Fast reply",
+      "igLabel": "Instagram · See our setups",
+      "areaLabel": "Coverage",
+      "areaValue": "Bogotá and surroundings",
+      "form": {
+        "name": "Your name",
+        "namePh": "e.g. María Fernanda",
+        "type": "Event type",
+        "typeOptions": [
+          "Prom (senior year)",
+          "Quinceañera",
+          "Other"
+        ],
+        "date": "Event date",
+        "phone": "Your WhatsApp",
+        "phonePh": "e.g. 300 123 4567",
+        "guests": "Number of guests",
+        "guestsPh": "e.g. 120",
+        "package": "Package of interest",
+        "packageOptions": [
+          "Not sure yet",
+          "Essential",
+          "Complete",
+          "Premium"
+        ],
+        "message": "Tell us about the venue or what you have in mind",
+        "messagePh": "e.g. it's an indoor venue in the north, we'd like a screen for the class video…",
+        "honeypot": "Do not fill this field",
+        "submit": "Send request",
+        "privacy": "We reply on WhatsApp. We use your details only to answer your request.",
+        "msgIntro": "Hi! I'd like a quote for my event 🎉",
+        "msgName": "Name",
+        "msgType": "Type",
+        "msgPhone": "Phone",
+        "msgDate": "Date",
+        "msgGuests": "Guests",
+        "msgPackage": "Package of interest",
+        "errName": "Please enter your name so we can get back to you.",
+        "errNoWa": "The WhatsApp number hasn't been configured.",
+        "sending": "Sending…",
+        "ok": "Done! We've received your request and will be in touch very soon.",
+        "fail": "We couldn't send the form. We're opening WhatsApp so your message isn't lost.",
+        "botOk": "Thanks! We'll be in touch soon.",
+        "budget": "Budget range",
+        "budgetOptions": [
+          "Prefer not to say yet",
+          "Up to COP 3,000,000",
+          "COP 3,000,000 – 6,000,000",
+          "COP 6,000,000 – 10,000,000",
+          "Over COP 10,000,000"
+        ],
+        "channel": "How would you like us to contact you?",
+        "channelOptions": [
+          "WhatsApp",
+          "Phone call",
+          "Email"
+        ],
+        "msgBudget": "Budget",
+        "msgChannel": "Preferred contact",
+        "consent": "I authorise the processing of my personal data in accordance with the <a href=\"/en/privacy/\" target=\"_blank\" rel=\"noopener\">Data Processing Policy</a>.",
+        "consentMinor": "If you are under 18, please ask a parent or guardian to complete this form.",
+        "errConsent": "You need to authorise the processing of your data to send the request."
+      }
+    },
+    "footer": {
+      "tagline": "Technical production for proms and quinceañeras in Bogotá. A line by Producción Técnica SAS.",
+      "navTitle": "Navigation",
+      "contactTitle": "Contact",
+      "legal": "© {year} Producción Técnica SAS · NIT {{LEGAL_NIT}} · Bogotá, Colombia",
+      "terms": "Terms",
+      "privacy": "Privacy",
+      "legalLinks": [
+        {
+          "href": "/en/privacy/",
+          "t": "Data policy"
+        },
+        {
+          "href": "/en/terms/",
+          "t": "Terms"
+        }
+      ]
+    },
+    "notFound": {
+      "code": "Error 404",
+      "titleA": "This page",
+      "titleEm": "doesn't exist.",
+      "text": "The link may be broken or we may have moved it. Let's get you back to where everything is.",
+      "home": "Go to homepage",
+      "wa": "Message us on WhatsApp"
+    },
+    "team": {
+      "eyebrow": "Team",
+      "titleA": "Behind",
+      "titleEm": "every setup.",
+      "lede": "Hiring production means hiring people. These are the ones who will be at your event.",
+      "note": "⚠️ Placeholder data. Replace with the real names, roles and photos of the team — with each person's permission to publish their image.",
+      "members": [
+        {
+          "name": "[Name]",
+          "role": "Production director",
+          "bio": "[Short bio: years in the trade and the kind of events they have run.]"
+        },
+        {
+          "name": "[Name]",
+          "role": "Technical lead · Sound",
+          "bio": "[Short bio: technical background and notable setups.]"
+        },
+        {
+          "name": "[Name]",
+          "role": "Lighting design",
+          "bio": "[Short bio: design approach and stage experience.]"
+        },
+        {
+          "name": "[Name]",
+          "role": "Event coordination",
+          "bio": "[Short bio: role in dealing with families and committees.]"
+        }
+      ]
+    },
+    "cases": {
+      "eyebrow": "Case studies",
+      "titleA": "What we have",
+      "titleEm": "built.",
+      "note": "⚠️ Figures pending. Do not invent them: ask operations for the real numbers from completed events and replace each [___]. A false figure here destroys the trust the rest of the page builds.",
+      "items": [
+        {
+          "n": "[___]",
+          "unit": "attendees",
+          "label": "School prom",
+          "text": "[City or district] · [Month and year]. [What was set up: stage size, screens, sound power.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "events",
+          "label": "Oct–Nov season",
+          "text": "[Year]. [How many events were delivered in high season and with what crew.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "hours",
+          "label": "Largest setup",
+          "text": "[Description of the most complex setup and how long it took to deliver.]"
+        },
+        {
+          "n": "[___]",
+          "unit": "years",
+          "label": "In operation",
+          "text": "[See the README note about the incorporation date before completing this figure.]"
+        }
+      ]
+    }
+  }
+}

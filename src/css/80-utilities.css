@@ -1,0 +1,88 @@
+/* ============================================================
+   WhatsApp flotante, reveals y accesibilidad
+   ============================================================ */
+
+/* ---------- WHATSAPP FLOTANTE ----------
+   Móvil: círculo perfecto de 56px con el ícono centrado.
+   ≥520px: píldora con texto y padding equilibrado.
+
+   El verde de WhatsApp se queda a propósito: es un código de color que
+   la gente reconoce sin leer, y cambiarlo por la paleta de marca costaría
+   clics. Lo que se armoniza es el halo, que ahora lleva tinte violeta
+   para amarrarlo al resto del sitio. */
+.wa{
+  position:fixed;
+  /* Respeta la barra de gestos del iPhone. El <meta viewport> lleva
+     viewport-fit=cover, así que sin esto el botón queda pisado. */
+  right:max(1rem, env(safe-area-inset-right, 0px));
+  bottom:max(1rem, env(safe-area-inset-bottom, 0px));
+  z-index:70;
+
+  width:56px;height:56px;
+  display:grid;place-items:center;
+  border-radius:100px;
+
+  background:#22C35E;color:#042A14;
+  font-weight:700;font-size:.92rem;line-height:1;
+  box-shadow:
+    0 10px 30px -8px rgba(34,195,94,.55),
+    0 4px 22px -6px rgba(110,92,216,.26),
+    0 0 0 1px rgba(255,255,255,.16) inset;
+  transition:transform .5s var(--ease-out), box-shadow .5s var(--ease-out);
+
+  /* Entra cuando el preloader ya salió, y da tres pulsos. No más. */
+  animation:waIn .7s var(--ease-out) 1.15s both;
+}
+.wa svg{flex:none}
+.wa .txt{display:none}
+
+@media(min-width:520px){
+  .wa{
+    width:auto;height:auto;
+    display:flex;align-items:center;gap:.65rem;
+    padding:.95rem 1.5rem;
+    right:max(1.5rem, env(safe-area-inset-right, 0px));
+    bottom:max(1.5rem, env(safe-area-inset-bottom, 0px));
+  }
+  .wa .txt{display:inline}
+}
+
+.wa:hover,.wa:focus-visible{
+  transform:translateY(-3px) scale(1.03);
+  box-shadow:
+    0 18px 42px -10px rgba(34,195,94,.7),
+    0 6px 30px -6px rgba(110,92,216,.38),
+    0 0 0 1px rgba(255,255,255,.24) inset;
+}
+.wa:active{transform:translateY(-1px) scale(.99)}
+
+/* Anillo de pulso: tres veces y para. Un latido perpetuo compite con
+   el resto de la página y termina leyéndose como banner. */
+.wa::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;
+  pointer-events:none;
+  box-shadow:0 0 0 0 rgba(34,195,94,.5);
+  animation:pulse 2.4s ease-out 2s 3;
+}
+
+@keyframes waIn{
+  from{opacity:0;transform:translateY(14px) scale(.85)}
+  to  {opacity:1;transform:none}
+}
+@keyframes pulse{
+  70% {box-shadow:0 0 0 15px rgba(34,195,94,0)}
+  100%{box-shadow:0 0 0 0 rgba(34,195,94,0)}
+}
+
+/* Sin JS el preloader no existe, así que el botón no debe esperarlo */
+.no-js .wa{animation:none;opacity:1}
+
+/* ---------- REVELADO AL SCROLL ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .95s var(--ease-out),transform .95s var(--ease-out);transition-delay:calc(var(--i,0)*80ms)}
+.rv.in{opacity:1;transform:none}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+  .beam,.spot{animation:none}
+}

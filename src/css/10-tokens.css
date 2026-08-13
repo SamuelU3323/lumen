@@ -1,0 +1,58 @@
+/* ============================================================
+   Tokens de diseño
+   ============================================================ */
+
+/* ---------- TOKENS ----------
+
+   Dirección: "sala a oscuras después del montaje", no "discoteca".
+
+   La paleta anterior era LED puro y saturado al máximo — magenta #FF2E93
+   y cian #16E0FF son colores de neón. Sobre negro y repetidos por toda la
+   página leen como fiesta de quince barata, justo lo contrario de lo que
+   se quiere vender.
+
+   Esta versión conserva las mismas familias de tono pero les baja el croma
+   y les sube la profundidad: el violeta manda, el rosa aparece poco, el
+   frío casi se retira y entra un champán cálido para los detalles. El
+   color fuerte se lo dejamos a las luces del hero, que es donde tiene
+   sentido narrativo. */
+:root{
+  --ink:        #08080C;   /* negro casi neutro; antes tiraba a morado */
+  --ink-2:      #0C0C11;
+  --ink-3:      #131319;
+  --line:       rgba(255,255,255,.09);
+  --line-soft:  rgba(255,255,255,.05);
+
+  --violet:     #6E5CD8;   /* acento principal. Antes #7C5CFF, eléctrico */
+  --magenta:    #C25478;   /* rosa empolvado. Antes #FF2E93, neón */
+  --cyan:       #8FC4D6;   /* frío apagado. Solo foco y detalles mínimos */
+  --champagne:  #DCC9A6;   /* cálido de realce, para tipografía */
+  --amber:      #D9A566;   /* avisos */
+
+  --text:       #F4F2EE;   /* blanco cálido; antes tiraba a lila */
+  --muted:      #A5A0A8;
+  --muted-2:    #6F6B74;
+
+  /* Un solo degradado, y con un trabajo muy acotado: el logotipo, la barra
+     de progreso y la insignia del paquete destacado. Nada más.
+
+     Antes había uno en 19 sitios, incluido el texto de diez titulares. Un
+     acento que aparece en todas partes deja de ser un acento — y el texto
+     con degradado es lo que más rápido delata una plantilla. Ahora los
+     titulares se resuelven con tipografía: cursiva y color, sin efecto. */
+  --grad-led:    linear-gradient(105deg, var(--cyan) 0%, var(--violet) 55%, var(--magenta) 100%);
+
+  /* Tipografía — stacks de sistema, cero dependencias externas */
+  --display: 'Didot','Bodoni 72','Bodoni MT','Playfair Display','Iowan Old Style',Georgia,ui-serif,serif;
+  --sans: ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  --mono: ui-monospace,'SF Mono','Cascadia Code','Roboto Mono',Consolas,monospace;
+
+  /* Ritmo */
+  --pad: clamp(1.25rem, 5vw, 2.5rem);
+  --maxw: 1240px;
+  --sec-y: clamp(5rem, 13vw, 10rem);
+  --r: 18px;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}

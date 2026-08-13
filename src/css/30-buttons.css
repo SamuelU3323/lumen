@@ -1,0 +1,50 @@
+/* ============================================================
+   Botones
+   ============================================================ */
+
+/* ---------- BOTONES ---------- */
+.btn{
+  --bg:transparent; --fg:var(--text); --bd:var(--line);
+  display:inline-flex;align-items:center;justify-content:center;gap:.6rem;
+  padding:.95rem 1.65rem;
+  border:1px solid var(--bd);
+  border-radius:100px;
+  background:var(--bg);color:var(--fg);
+  font-size:.92rem;font-weight:600;
+  letter-spacing:-.005em;          /* el texto en negrita ya abre por sí solo */
+  line-height:1;
+  cursor:pointer;
+  transition:transform .5s var(--ease-out), box-shadow .5s var(--ease-out),
+             background .3s, border-color .3s, color .3s;
+  position:relative;
+  text-align:center;
+  white-space:nowrap;
+}
+.btn svg{flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+
+/* Botón principal: sólido, no degradado.
+   Un relleno arcoíris en el CTA es la señal más rápida de plantilla.
+   En blanco tiene 15.8:1 de contraste, se lee como decisión y deja que
+   el color lo pongan las luces del fondo — que para eso están. */
+.btn-primary{
+  --bd:transparent;
+  background:var(--text);
+  color:#0A0410;
+  font-weight:700;
+}
+.btn-primary:hover,.btn-primary:focus-visible{
+  background:#FFFFFF;
+  box-shadow:0 16px 40px -14px rgba(110,92,216,.64),
+             0 4px 18px -8px rgba(194,84,120,.35);
+}
+
+.btn-ghost:hover,.btn-ghost:focus-visible{
+  --bd:rgba(255,255,255,.34);
+  background:rgba(255,255,255,.045);
+}
+
+/* Tamaño reducido para la barra de navegación: el CTA del nav no debe
+   competir con el del hero. */
+.btn-sm{padding:.7rem 1.25rem;font-size:.85rem}

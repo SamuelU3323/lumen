@@ -1,0 +1,36 @@
+# Caddyfile — sirve la preview estática del sitio.
+#
+# Escucha en el puerto 80 DENTRO del contenedor; docker lo mapea al 8090
+# del host (ver DESPLIEGUE-SERVIDOR.md). Accesible por Tailscale en
+# http://samuel-server:8090
+#
+# No gestiona HTTPS ni dominios: es una preview interna en la tailnet.
+
+:80 {
+	root * /srv
+	file_server
+	encode gzip zstd
+
+	# SPA-friendly: si no existe el archivo, intenta .html y luego 404.
+	try_files {path} {path}.html {path}/index.html
+
+	# La landing es una sola página; el 404 del build cubre rutas sueltas.
+	handle_errors {
+		rewrite * /404.html
+		file_server
+	}
+
+	header {
+		X-Content-Type-Options nosniff
+		X-Frame-Options DENY
+		Referrer-Policy strict-origin-when-cross-origin
+		# Preview: refuerza el noindex también por cabecera
+		X-Robots-Tag "noindex, nofollow"
+		-Server
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

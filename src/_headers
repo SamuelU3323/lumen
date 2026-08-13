@@ -1,0 +1,27 @@
+# Cabeceras para Netlify y Cloudflare Pages.
+# Vercel usa vercel.json (mismas reglas).
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=(), interest-cohort=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# El HTML se revalida siempre: al publicar cambios se ven de inmediato.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+# CSS y JS llevan hash de contenido al desplegar; se pueden cachear un año.
+# Si NO usas hash en los nombres, baja esto a max-age=3600.
+/css/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/js/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable

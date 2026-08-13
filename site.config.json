@@ -1,0 +1,47 @@
+{
+  "_comment": "ÚNICO archivo que hay que editar. Todo el sitio se genera desde aquí. Ejecutar: npm run build",
+
+  "brand": {
+    "BRAND_NAME": "[NOMBRE]",
+    "YEARS_COPY": "[XX] años"
+  },
+
+  "contact": {
+    "_help_WA_NUMBER": "Formato internacional SIN + ni espacios. Colombia = 57 + 10 digitos. Ej: 573001234567",
+    "WA_NUMBER": "57XXXXXXXXXX",
+    "WA_DISPLAY": "+57 XXX XXX XXXX",
+    "EMAIL": "CORREO@PLACEHOLDER.com",
+    "INSTAGRAM_HANDLE": "placeholder",
+    "INSTAGRAM_URL": "https://instagram.com/PLACEHOLDER"
+  },
+
+  "site": {
+    "_help_SITE_URL": "Sin barra final. Se usa en canonical, OpenGraph, sitemap y JSON-LD.",
+    "SITE_URL": "https://EJEMPLO-DOMINIO.com"
+  },
+
+  "legal": {
+    "LEGAL_NIT": "901.042.060",
+    "ADDRESS_STREET": "[PENDIENTE VERIFICAR]",
+    "ADDRESS_ZIP": "[PENDIENTE]"
+  },
+
+  "pricing": {
+    "_help": "Precio 'desde' de cada paquete, o la palabra Cotiza",
+    "PRICE_ESENCIAL": "Cotiza",
+    "PRICE_COMPLETO": "Cotiza",
+    "PRICE_PREMIUM": "Cotiza"
+  },
+
+  "forms": {
+    "_help_FORM_ENDPOINT": "Endpoint que recibe el formulario y lo manda por correo. Vacio = el formulario abre WhatsApp directamente (sin correo). Ver DEPLOY.md seccion 'Correo'.",
+    "FORM_ENDPOINT": ""
+  },
+
+  "analytics": {
+    "_help": "Todo opcional. Vacio = no se inyecta nada y el sitio no hace ninguna peticion externa.",
+    "GA4_ID": "",
+    "META_PIXEL_ID": "",
+    "GOOGLE_SITE_VERIFICATION": ""
+  }
+}

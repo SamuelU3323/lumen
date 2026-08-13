@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="{{LANG}}" data-wa="{{WA_NUMBER}}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080C">
+
+<title>{{t.meta.title}}</title>
+<meta name="description" content="{{t.meta.description}}">
+<meta name="keywords" content="{{t.meta.keywords}}">
+<meta name="author" content="Producción Técnica SAS">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{CANONICAL}}">
+{{BLOCK:hreflang}}
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="{{OG_LOCALE}}">
+<meta property="og:site_name" content="{{BRAND_NAME}}">
+<meta property="og:title" content="{{t.meta.ogTitle}}">
+<meta property="og:description" content="{{t.meta.ogDescription}}">
+<meta property="og:url" content="{{CANONICAL}}">
+<!-- REEMPLAZAR: imagen 1200x630px real de un montaje -->
+<meta property="og:image" content="{{SITE_URL}}/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{t.meta.ogImageAlt}}">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238FC4D6'/%3E%3Cstop offset='.55' stop-color='%236E5CD8'/%3E%3Cstop offset='1' stop-color='%23C25478'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2308080C'/%3E%3Cpath d='M16 4 L25 28 H7 Z' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/css/styles.css">
+{{HEAD_EXTRA}}
+</head>
+
+<body>
+<a class="skip" href="#main">{{t.a11y.skip}}</a>
+
+<!-- Preloader: solo primera visita de la sesión, ~1.1 s máximo -->
+<div class="preload" aria-hidden="true">
+  <div class="preload-in">
+    <svg class="mark-lg" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#8FC4D6"/><stop offset=".55" stop-color="#6E5CD8"/><stop offset="1" stop-color="#C25478"/>
+      </linearGradient></defs>
+      <path d="M24 3 L38 45 H10 Z" fill="url(#pg)" opacity=".18"/>
+      <path d="M24 3 L31 45 H17 Z" fill="url(#pg)" opacity=".5"/>
+      <path d="M24 3 L26 45 H22 Z" fill="url(#pg)"/>
+    </svg>
+    <div class="preload-bar"><i></i></div>
+  </div>
+</div>
+
+{{BLOCK:rail}}
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="{{t.a11y.home}}">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="#0A0410">
+          <path d="M24 4 L38 44 H10 Z" opacity=".3"/>
+          <path d="M24 4 L31 44 H17 Z" opacity=".62"/>
+          <path d="M24 4 L26 44 H22 Z"/>
+        </svg>
+      </span>
+      <span>{{BRAND_NAME}}<small>{{t.nav.byline}}</small></span>
+    </a>
+
+    {{BLOCK:navlinks}}
+
+    <div class="nav-right">
+      {{BLOCK:langswitch}}
+      <a class="btn btn-primary btn-sm nav-cta" href="{{WA_LINK}}" target="_blank" rel="noopener">{{t.nav.cta}}</a>
+    </div>
+  </div>
+  <i class="progress" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+
+<!-- ============================================================
+     1 · HERO
+     VIDEO (opcional): reemplazar .beams por
+     <video class="hero-video" autoplay muted loop playsinline poster="…">
+     Proporción 16:9, ≤4 MB.
+     ============================================================ -->
+<section class="hero" id="top">
+  <div class="beams" aria-hidden="true">
+    <span class="beam b1"></span><span class="beam b2"></span>
+    <span class="beam b3"></span><span class="beam b4"></span>
+  </div>
+  <div class="spots" aria-hidden="true">
+    <span class="spot s1"></span><span class="spot s2"></span><span class="spot s3"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="wrap hero-in">
+    <p class="eyebrow rv"><span class="idx">[00]</span> {{t.hero.eyebrow}}</p>
+
+    <h1 class="display h-xl rv split">
+      {{t.hero.titleA}}<br>
+      {{t.hero.titleB}}<br>
+      <span class="grad italic">{{t.hero.titleEm}}</span> {{t.hero.titleC}}
+    </h1>
+
+    <p class="lede rv" style="--i:2">{{t.hero.lede}}</p>
+
+    <div class="hero-ctas rv" style="--i:3">
+      <a class="btn btn-primary magnetic" href="{{WA_LINK}}" target="_blank" rel="noopener">
+        {{ICON:whatsapp}}{{t.hero.cta1}}
+      </a>
+      <a class="btn btn-ghost magnetic" href="#paquetes">{{t.hero.cta2}}</a>
+    </div>
+
+    {{BLOCK:herometa}}
+  </div>
+
+  <div class="scroll-cue" aria-hidden="true"><i></i> {{t.hero.scroll}}</div>
+</section>
+
+
+<!-- 2 · RESPALDO -->
+<section class="section backing" id="respaldo">
+  <div class="wrap">
+    <div class="backing-top">
+      <div class="rv">
+        <span class="seal">{{ICON:star}} {{t.backing.seal}}</span>
+        <h2 class="display h-lg split">
+          {{t.backing.titleA}}<br>
+          <span class="grad">{{t.backing.titleEm}}</span> {{t.backing.titleB}}
+        </h2>
+      </div>
+      <div class="rv" style="--i:1"><p class="lede">{{t.backing.lede}}</p></div>
+    </div>
+    {{BLOCK:values}}
+  </div>
+</section>
+
+
+{{BLOCK:marquee}}
+
+
+<!-- 3 · SERVICIOS -->
+<section class="section" id="servicios">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[01]</span> {{t.services.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.services.titleA}}<br>{{t.services.titleB}}
+        <span class="grad italic">{{t.services.titleEm}}</span> {{t.services.titleC}}
+      </h2>
+    </div>
+    {{BLOCK:services}}
+  </div>
+</section>
+
+
+<!-- 4 · PAQUETES -->
+<section class="section alt" id="paquetes">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[02]</span> {{t.packages.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.packages.titleA}}<br><span class="grad italic">{{t.packages.titleEm}}</span>
+      </h2>
+      <p class="lede rv" style="--i:2;margin-top:1.5rem">{{t.packages.lede}}</p>
+    </div>
+    {{BLOCK:packages}}
+    <p class="pricing-note small rv" data-draft>{{t.packages.note}}</p>
+  </div>
+</section>
+
+
+<!-- 5 · CÓMO FUNCIONA -->
+<section class="section" id="proceso">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[03]</span> {{t.steps.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.steps.titleA}}<br>{{t.steps.titleB}} <span class="grad italic">{{t.steps.titleEm}}</span>
+      </h2>
+    </div>
+    {{BLOCK:steps}}
+  </div>
+</section>
+
+
+<!-- 6 · GALERÍA
+     Las imágenes son ilustraciones SVG de relleno. Para poner fotos reales,
+     cambiar los datos en content.json (campo "file") y dejar el archivo en
+     src/assets/. El build respeta la proporción declarada en "ratio". -->
+<section class="section alt" id="galeria">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[04]</span> {{t.gallery.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.gallery.titleA}}<br>{{t.gallery.titleB}} <span class="grad italic">{{t.gallery.titleEm}}</span>
+      </h2>
+    </div>
+    {{BLOCK:galleryfilter}}
+    {{BLOCK:gallery}}
+    <p class="small rv" style="margin-top:1.5rem" data-draft>{{t.gallery.note}}</p>
+  </div>
+</section>
+
+
+<!-- 7 · POR QUÉ NOSOTROS -->
+<section class="section" id="porque">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[05]</span> {{t.why.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.why.titleA}}<br>{{t.why.titleB}} <span class="grad italic">{{t.why.titleEm}}</span>
+      </h2>
+      <p class="lede rv" style="--i:2;margin-top:1.5rem">{{t.why.lede}}</p>
+    </div>
+    {{BLOCK:compare}}
+  </div>
+</section>
+
+
+<!-- 8 · CASOS CON CIFRAS
+     ⚠️ Los números son marcadores [___]. NO inventarlos: pedirlos a
+     operaciones. Un dato falso aquí destruye la confianza que construye
+     el resto de la página. -->
+<section class="section alt" id="casos">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[06]</span> {{t.cases.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.cases.titleA}}<br><span class="grad italic">{{t.cases.titleEm}}</span>
+      </h2>
+    </div>
+    {{BLOCK:cases}}
+    <p class="small rv" style="margin-top:1.5rem" data-draft>{{t.cases.note}}</p>
+  </div>
+</section>
+
+
+<!-- 9 · EQUIPO
+     ⚠️ Nombres y retratos de relleno. Cada persona debe autorizar por
+     escrito la publicación de su imagen. -->
+<section class="section" id="equipo">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[07]</span> {{t.team.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.team.titleA}} <span class="grad italic">{{t.team.titleEm}}</span>
+      </h2>
+      <p class="lede rv" style="--i:2;margin-top:1.5rem">{{t.team.lede}}</p>
+    </div>
+    {{BLOCK:team}}
+    <p class="small rv" style="margin-top:1.5rem" data-draft>{{t.team.note}}</p>
+  </div>
+</section>
+
+
+<!-- 10 · TESTIMONIOS
+     ⚠️ SON ANDAMIOS, NO RESEÑAS REALES. Reemplazar en content.json o
+     eliminar la sección hasta tener reseñas con autorización escrita. -->
+<section class="section alt" id="testimonios">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[06]</span> {{t.testimonials.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.testimonials.titleA}}<br><span class="grad italic">{{t.testimonials.titleEm}}</span>
+      </h2>
+    </div>
+    {{BLOCK:testimonials}}
+    <p class="small rv" style="margin-top:1.5rem" data-draft>{{t.testimonials.note}}</p>
+  </div>
+</section>
+
+
+<!-- 9 · FAQ -->
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow rv"><span class="idx">[07]</span> {{t.faq.eyebrow}}</p>
+      <h2 class="display h-lg rv split">
+        {{t.faq.titleA}}<br><span class="grad italic">{{t.faq.titleEm}}</span>
+      </h2>
+    </div>
+    {{BLOCK:faq}}
+  </div>
+</section>
+
+
+<!-- 10 · CTA FINAL + CONTACTO -->
+<section class="section final" id="contacto">
+  <div class="wrap">
+    <div class="final-grid">
+      <div>
+        <p class="eyebrow rv"><span class="idx">[08]</span> {{t.contact.eyebrow}}</p>
+        <h2 class="display h-lg rv split">
+          {{t.contact.titleA}}<br>{{t.contact.titleB}}<br>
+          <span class="grad italic">{{t.contact.titleEm}}</span>
+        </h2>
+        <p class="lede rv" style="--i:2;margin-top:1.75rem">{{t.contact.lede}}</p>
+        {{BLOCK:contactlist}}
+      </div>
+
+      <!-- Formulario. Según FORM_ENDPOINT en site.config.json:
+           vacío → abre WhatsApp con el mensaje escrito, sin servidor.
+           con URL → envía por correo, con WhatsApp de respaldo.
+           Ver DEPLOY.md, sección "Correo". -->
+      <div class="rv" style="--i:2">{{BLOCK:form}}</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+{{BLOCK:footer}}
+
+<a class="wa" href="{{WA_LINK}}" target="_blank" rel="noopener" aria-label="{{t.a11y.waAria}}">
+  {{ICON:whatsapp-lg}}<span class="txt">{{t.wa.text}}</span>
+</a>
+
+<!-- Cadenas que necesita el JS en tiempo de ejecución -->
+<script type="application/json" id="i18n">{{I18N_RUNTIME}}</script>
+
+{{BLOCK:jsonld}}
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>

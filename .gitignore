@@ -1,0 +1,22 @@
+# Salida del build — se regenera con `npm run build`
+dist/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+
+# Config con datos reales, si algún día se separa del repo.
+# Por ahora site.config.json SÍ se versiona (no contiene secretos:
+# el número de WhatsApp y el correo son públicos en el sitio).
+# Si más adelante se agregan claves privadas, moverlas a .env y descomentar:
+# .env
+# .env.local

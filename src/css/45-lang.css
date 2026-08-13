@@ -1,0 +1,58 @@
+/* ============================================================
+   Selector de idioma, cabeceras de sección y utilidades nuevas
+   ============================================================ */
+
+/* ---------- Selector ES / EN ----------
+   Dos enlaces reales a /  y  /en/, no un botón que cambia texto con JS.
+   Así cada idioma tiene su URL, Google puede indexar ambas y el enlace
+   se puede compartir. */
+.nav-right{display:flex;align-items:center;gap:.85rem}
+
+.lang{
+  display:flex;align-items:center;gap:1px;
+  border:1px solid var(--line);border-radius:100px;
+  padding:2px;background:rgba(255,255,255,.02);
+}
+.lang a{
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;
+  padding:.42rem .6rem;border-radius:100px;
+  color:var(--muted-2);line-height:1;
+  transition:color .3s,background .3s;
+}
+.lang a:hover{color:var(--text)}
+.lang a.on{color:var(--ink);background:var(--text);font-weight:700}
+@media(max-width:520px){
+  .lang a{padding:.4rem .5rem;font-size:.58rem}
+}
+
+
+/* ---------- Cabecera de sección ----------
+   Antes iba con estilos en línea repetidos en cada sección. */
+.sec-head{max-width:44rem;margin-bottom:clamp(2.5rem,5vw,4rem)}
+
+
+/* ---------- Sección alterna ----------
+   Sustituye a los style="background:…" que había en el HTML. */
+.section.alt{background:var(--ink-2);border-block:1px solid var(--line-soft)}
+
+
+/* ---------- Imágenes de la galería ----------
+   Los marcadores ahora son <img> con SVG, no divs con degradado.
+   object-fit mantiene el encuadre cuando se cambien por fotos reales
+   de proporción ligeramente distinta. */
+.shot img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .8s var(--ease-out);
+}
+.shot:hover img{transform:scale(1.04)}
+.shot{background:var(--ink-3)}
+
+/* Las clases de proporción se aplican ahora sobre <img> */
+img.ar-169{aspect-ratio:16/9}
+img.ar-11 {aspect-ratio:1/1}
+img.ar-43 {aspect-ratio:4/3}
+img.ar-916{aspect-ratio:9/16}
+img.ar-32 {aspect-ratio:3/2}
+
+/* En el lightbox la imagen se muestra completa, sin recortar */
+.lightbox img{width:100%;height:auto;object-fit:contain;aspect-ratio:auto}

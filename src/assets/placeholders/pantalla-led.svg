@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img">
+  <defs>
+    <linearGradient id="skypantallaled" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131319"/><stop offset="1" stop-color="#0C0C11"/>
+    </linearGradient>
+    <radialGradient id="glowVpantallaled" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6E5CD8" stop-opacity=".55"/><stop offset="1" stop-color="#6E5CD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRpantallaled" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C25478" stop-opacity=".45"/><stop offset="1" stop-color="#C25478" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIpantallaled" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8FC4D6" stop-opacity=".3"/><stop offset="1" stop-color="#8FC4D6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beampantallaled" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softpantallaled"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft2pantallaled"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#skypantallaled)"/>
+    <ellipse cx="500" cy="480" rx="450" ry="400" fill="url(#glowVpantallaled)" filter="url(#soft2pantallaled)"/>
+    <rect x="130" y="220" width="740" height="440" rx="8" fill="#000" opacity=".6"/>
+    <rect x="150" y="240" width="700" height="400" rx="4" fill="#6E5CD8" opacity=".2"/>
+    <g stroke="#8FC4D6" stroke-opacity=".16" stroke-width="1.4">
+      <line x1="150" y1="240" x2="150" y2="640"/><line x1="200" y1="240" x2="200" y2="640"/><line x1="250" y1="240" x2="250" y2="640"/><line x1="300" y1="240" x2="300" y2="640"/><line x1="350" y1="240" x2="350" y2="640"/><line x1="400" y1="240" x2="400" y2="640"/><line x1="450" y1="240" x2="450" y2="640"/><line x1="500" y1="240" x2="500" y2="640"/><line x1="550" y1="240" x2="550" y2="640"/><line x1="600" y1="240" x2="600" y2="640"/><line x1="650" y1="240" x2="650" y2="640"/><line x1="700" y1="240" x2="700" y2="640"/><line x1="750" y1="240" x2="750" y2="640"/><line x1="800" y1="240" x2="800" y2="640"/><line x1="850" y1="240" x2="850" y2="640"/>
+      <line x1="150" y1="240" x2="850" y2="240"/><line x1="150" y1="290" x2="850" y2="290"/><line x1="150" y1="340" x2="850" y2="340"/><line x1="150" y1="390" x2="850" y2="390"/><line x1="150" y1="440" x2="850" y2="440"/><line x1="150" y1="490" x2="850" y2="490"/><line x1="150" y1="540" x2="850" y2="540"/><line x1="150" y1="590" x2="850" y2="590"/><line x1="150" y1="640" x2="850" y2="640"/>
+    </g>
+    <circle cx="500" cy="440" r="120" fill="#C25478" opacity=".18"/>
+    <g fill="#000" opacity=".82"><circle cx="3.5" cy="931.2" r="13.0"/><path d="M-21.2 1000 q24.6 -53.2 49.3 0 z"/><circle cx="41.0" cy="955.2" r="17.6"/><path d="M7.5 1000 q33.5 -23.7 67.0 0 z"/><circle cx="99.7" cy="945.9" r="14.5"/><path d="M72.3 1000 q27.5 -36.8 54.9 0 z"/><circle cx="136.4" cy="945.8" r="12.5"/><path d="M112.5 1000 q23.8 -39.1 47.6 0 z"/><circle cx="206.9" cy="949.9" r="13.3"/><path d="M181.6 1000 q25.3 -34.1 50.6 0 z"/><circle cx="260.5" cy="956.7" r="12.1"/><path d="M237.5 1000 q23.0 -28.7 46.1 0 z"/><circle cx="282.6" cy="947.5" r="15.0"/><path d="M254.0 1000 q28.6 -34.5 57.1 0 z"/><circle cx="328.2" cy="929.2" r="11.0"/><path d="M307.2 1000 q21.0 -57.6 42.0 0 z"/><circle cx="397.8" cy="957.7" r="17.5"/><path d="M364.6 1000 q33.2 -21.3 66.4 0 z"/><circle cx="429.0" cy="931.2" r="18.4"/><path d="M394.0 1000 q34.9 -46.7 69.9 0 z"/><circle cx="480.0" cy="932.5" r="15.7"/><path d="M450.1 1000 q29.9 -48.6 59.8 0 z"/><circle cx="568.1" cy="935.2" r="15.2"/><path d="M539.1 1000 q29.0 -46.5 57.9 0 z"/><circle cx="610.7" cy="949.5" r="12.2"/><path d="M587.5 1000 q23.2 -35.9 46.4 0 z"/><circle cx="657.0" cy="931.9" r="17.3"/><path d="M624.2 1000 q32.8 -47.4 65.6 0 z"/><circle cx="693.1" cy="936.2" r="13.8"/><path d="M666.9 1000 q26.2 -47.3 52.4 0 z"/><circle cx="762.9" cy="958.6" r="15.2"/><path d="M734.0 1000 q28.9 -23.2 57.8 0 z"/><circle cx="782.8" cy="951.0" r="15.7"/><path d="M753.0 1000 q29.7 -30.2 59.5 0 z"/><circle cx="847.1" cy="937.7" r="16.0"/><path d="M816.8 1000 q30.4 -43.1 60.7 0 z"/><circle cx="913.4" cy="931.9" r="17.2"/><path d="M880.6 1000 q32.8 -47.4 65.5 0 z"/><circle cx="952.1" cy="935.2" r="16.4"/><path d="M921.0 1000 q31.1 -45.1 62.2 0 z"/></g></svg>

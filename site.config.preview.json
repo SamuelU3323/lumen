@@ -1,0 +1,42 @@
+{
+  "_comment": "CONFIG DE DEMOSTRACIÓN — solo para el build de preview (npm run build:preview). Todos los valores son de muestra, NINGUNO es real. El config de producción es site.config.json. No publicar con este.",
+
+  "brand": {
+    "BRAND_NAME": "LUMEN",
+    "YEARS_COPY": "más de 20 años"
+  },
+
+  "contact": {
+    "WA_NUMBER": "573001112233",
+    "WA_DISPLAY": "+57 300 111 2233 (demo)",
+    "EMAIL": "demo@ejemplo-lumen.com",
+    "INSTAGRAM_HANDLE": "lumen.demo",
+    "INSTAGRAM_URL": "https://instagram.com/"
+  },
+
+  "site": {
+    "SITE_URL": "http://samuel-server:8090"
+  },
+
+  "legal": {
+    "LEGAL_NIT": "901.042.060 (demo)",
+    "ADDRESS_STREET": "Dirección de muestra",
+    "ADDRESS_ZIP": "111111"
+  },
+
+  "pricing": {
+    "PRICE_ESENCIAL": "Cotiza",
+    "PRICE_COMPLETO": "Cotiza",
+    "PRICE_PREMIUM": "Cotiza"
+  },
+
+  "forms": {
+    "FORM_ENDPOINT": ""
+  },
+
+  "analytics": {
+    "GA4_ID": "",
+    "META_PIXEL_ID": "",
+    "GOOGLE_SITE_VERIFICATION": ""
+  }
+}

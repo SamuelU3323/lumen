@@ -1,0 +1,238 @@
+/* ============================================================
+   Secciones de contenido
+   ============================================================ */
+
+/* ---------- RESPALDO ---------- */
+.backing{border-block:1px solid var(--line-soft);background:var(--ink-2)}
+.backing-top{
+  display:grid;gap:2rem;align-items:end;
+  padding-bottom:3rem;margin-bottom:3rem;border-bottom:1px solid var(--line-soft);
+}
+@media(min-width:860px){.backing-top{grid-template-columns:1.15fr .85fr;gap:4rem}}
+.seal{
+  display:inline-flex;align-items:center;gap:.75rem;
+  padding:.55rem 1.1rem;border:1px solid var(--line);border-radius:100px;
+  background:rgba(255,255,255,.03);
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  margin-bottom:1.5rem;
+}
+.values{display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);border-radius:var(--r);overflow:hidden}
+@media(min-width:700px){.values{grid-template-columns:repeat(3,1fr)}}
+.value{background:var(--ink-2);padding:2rem 1.75rem;transition:background .4s}
+.value:hover{background:var(--ink-3)}
+.value .ico{
+  width:42px;height:42px;border-radius:12px;margin-bottom:1.25rem;
+  display:grid;place-items:center;
+  background:rgba(110,92,216,.09);border:1px solid rgba(110,92,216,.21);color:var(--violet);
+}
+.value h3{font-size:1.05rem;font-weight:650;letter-spacing:-.01em;margin-bottom:.5rem;font-family:var(--sans);line-height:1.3}
+.value p{font-size:.9rem;color:var(--muted);line-height:1.6}
+
+/* ---------- GRID GENÉRICO DE TARJETAS ---------- */
+.cards{display:grid;gap:1rem}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cards.c3{grid-template-columns:repeat(3,1fr)}}
+
+.card{
+  position:relative;
+  padding:2.25rem 1.9rem;
+  border:1px solid var(--line-soft);
+  border-radius:var(--r);
+  background:linear-gradient(165deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  overflow:hidden;
+  transition:transform .55s var(--ease-out), border-color .45s, background .45s;
+}
+.card::before{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  /* Antes .16 de violeta: el resplandor perseguía al cursor de forma
+     evidente. A .07 solo levanta ligeramente la superficie. */
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%), rgba(220,201,166,.07), transparent 64%);
+  opacity:0;transition:opacity .5s;
+}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.17)}
+.card:hover::before{opacity:1}
+.card .ico{
+  width:46px;height:46px;border-radius:13px;margin-bottom:1.5rem;
+  display:grid;place-items:center;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);
+  color:var(--cyan);
+  transition:color .4s, border-color .4s, background .4s;
+}
+.card:hover .ico{color:var(--magenta);border-color:rgba(194,84,120,.24);background:rgba(194,84,120,.06)}
+.card h3{font-family:var(--sans);font-size:1.2rem;font-weight:650;letter-spacing:-.015em;line-height:1.3;margin-bottom:.65rem}
+.card p{font-size:.94rem;color:var(--muted);line-height:1.62}
+.card .num{
+  position:absolute;top:1.5rem;right:1.75rem;
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--muted-2);
+}
+
+/* ---------- PAQUETES ---------- */
+.pricing{display:grid;gap:1.25rem;align-items:start}
+@media(min-width:980px){.pricing{grid-template-columns:repeat(3,1fr);gap:1rem}}
+.plan{
+  position:relative;
+  border:1px solid var(--line-soft);
+  border-radius:22px;
+  background:var(--ink-2);
+  padding:2.5rem 2rem;
+  display:flex;flex-direction:column;
+  transition:transform .55s var(--ease-out), border-color .45s;
+}
+.plan:hover{border-color:rgba(255,255,255,.16)}
+.plan.featured{
+  background:linear-gradient(175deg,rgba(110,92,216,.12),rgba(194,84,120,.05) 45%,var(--ink-2) 80%);
+  border-color:rgba(110,92,216,.32);
+  box-shadow:0 30px 80px -40px rgba(110,92,216,.45);
+}
+@media(min-width:980px){.plan.featured{transform:scale(1.035);z-index:2}.plan.featured:hover{transform:scale(1.035) translateY(-4px)}}
+.plan-tag{
+  position:absolute;top:-.75rem;left:50%;transform:translateX(-50%);
+  background:var(--grad-led);color:#0A0410;
+  font-family:var(--mono);font-size:.62rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  padding:.35rem 1rem;border-radius:100px;white-space:nowrap;
+}
+.plan h3{font-family:var(--sans);font-size:1.35rem;font-weight:700;letter-spacing:-.02em;margin-bottom:.4rem}
+.plan .for{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:1.75rem}
+.price{
+  font-family:var(--display);font-size:2.5rem;line-height:1;letter-spacing:-.03em;
+  padding-bottom:1.5rem;margin-bottom:1.5rem;border-bottom:1px solid var(--line-soft);
+}
+.price .cur{font-size:.85rem;font-family:var(--mono);letter-spacing:.1em;color:var(--muted-2);display:block;margin-bottom:.5rem;text-transform:uppercase}
+.plan ul{display:flex;flex-direction:column;gap:.85rem;margin-bottom:2.25rem;flex:1}
+.plan li{display:flex;gap:.75rem;font-size:.93rem;color:var(--muted);line-height:1.5}
+.plan li svg{flex:none;margin-top:.28rem;color:var(--violet)}
+.plan.featured li svg{color:var(--magenta)}
+.plan .btn{width:100%}
+
+.pricing-note{
+  margin-top:2rem;padding:1.25rem 1.5rem;
+  border:1px dashed var(--line);border-radius:14px;
+  background:rgba(255,255,255,.02);
+}
+
+/* ---------- PASOS ---------- */
+.steps{display:grid;gap:0;counter-reset:s}
+@media(min-width:900px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{
+  position:relative;padding:2.25rem 0;border-top:1px solid var(--line-soft);
+}
+@media(min-width:900px){
+  .step{padding:2.5rem 2rem 2.5rem 0;border-top:1px solid var(--line)}
+  .step:not(:last-child)::after{
+    content:"";position:absolute;top:-1px;right:1rem;width:8px;height:8px;
+    border-radius:50%;background:var(--ink);border:1px solid var(--line);
+    transform:translateY(-50%);
+  }
+}
+.step .n{
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.2em;color:var(--violet);
+  display:block;margin-bottom:1.25rem;
+}
+.step h3{font-family:var(--sans);font-size:1.15rem;font-weight:650;letter-spacing:-.015em;line-height:1.3;margin-bottom:.6rem}
+.step p{font-size:.92rem;color:var(--muted);line-height:1.6}
+
+/* ---------- GALERÍA ---------- */
+.gallery{display:grid;gap:.75rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:900px){.gallery{grid-template-columns:repeat(4,1fr);gap:1rem}}
+.shot{
+  position:relative;border-radius:14px;overflow:hidden;
+  border:1px solid var(--line-soft);
+  background:var(--ink-3);
+}
+.shot.tall{grid-row:span 2}
+@media(min-width:900px){.shot.wide{grid-column:span 2}}
+.shot figcaption{
+  position:absolute;inset:auto 0 0 0;
+  padding:2.5rem .9rem .9rem;
+  background:linear-gradient(180deg,transparent,rgba(8,8,12,.92));
+  font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);
+  transform:translateY(4px);opacity:0;transition:.45s var(--ease-out);
+}
+.shot:hover figcaption{transform:none;opacity:1}
+.shot .ph{transition:transform .8s var(--ease-out)}
+.shot:hover .ph{transform:scale(1.045)}
+
+/* Placeholder de media: gradiente + etiqueta. Mantiene la proporción real. */
+.ph{
+  width:100%;display:grid;place-items:center;position:relative;
+  background:
+    radial-gradient(90% 70% at 22% 18%, rgba(110,92,216,.32), transparent 60%),
+    radial-gradient(80% 65% at 82% 78%, rgba(194,84,120,.24), transparent 62%),
+    radial-gradient(70% 60% at 55% 100%, rgba(143,196,214,.16), transparent 60%),
+    var(--ink-3);
+}
+.ph::after{
+  content:attr(data-label);
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.5);text-align:center;padding:.5rem 1rem;line-height:1.5;
+  border:1px dashed rgba(255,255,255,.22);border-radius:8px;
+  background:rgba(6,5,10,.35);backdrop-filter:blur(4px);
+  max-width:88%;
+}
+.ar-43{aspect-ratio:4/3}
+.ar-11{aspect-ratio:1/1}
+.ar-169{aspect-ratio:16/9}
+.ar-916{aspect-ratio:9/16}
+.ar-32{aspect-ratio:3/2}
+
+/* ---------- POR QUÉ NOSOTROS — comparativa ---------- */
+.compare{
+  display:grid;gap:1px;background:var(--line-soft);
+  border:1px solid var(--line-soft);border-radius:var(--r);overflow:hidden;
+}
+@media(min-width:820px){.compare{grid-template-columns:1fr 1fr}}
+.col-head{
+  padding:1.5rem 1.75rem;background:var(--ink-3);
+  font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;
+  display:flex;align-items:center;gap:.65rem;
+}
+.col-head.us{color:var(--text)}
+.col-head.them{color:var(--muted-2)}
+.crow{padding:1.25rem 1.75rem;background:var(--ink-2);display:flex;gap:.85rem;align-items:flex-start;font-size:.93rem;line-height:1.55}
+.crow.us{color:var(--text)}
+.crow.them{color:var(--muted-2)}
+.crow svg{flex:none;margin-top:.25rem}
+.crow.us svg{color:var(--cyan)}
+.crow.them svg{color:var(--muted-2);opacity:.6}
+
+/* ---------- TESTIMONIOS ---------- */
+.quotes{display:grid;gap:1rem}
+@media(min-width:900px){.quotes{grid-template-columns:repeat(3,1fr)}}
+.quote{
+  border:1px solid var(--line-soft);border-radius:var(--r);
+  padding:2.25rem 1.9rem;background:var(--ink-2);
+  display:flex;flex-direction:column;
+}
+.quote .mark{font-family:var(--display);font-size:3.5rem;line-height:.6;color:var(--violet);opacity:.5;margin-bottom:1rem}
+.quote blockquote{margin:0;font-size:1.02rem;line-height:1.6;color:var(--muted);flex:1}
+.quote figcaption{margin-top:1.75rem;padding-top:1.25rem;border-top:1px solid var(--line-soft);font-size:.85rem}
+.quote cite{font-style:normal;font-weight:650;color:var(--text);display:block}
+.quote .role{color:var(--muted-2);font-size:.8rem}
+.badge-eg{
+  display:inline-block;margin-bottom:1.25rem;
+  font-family:var(--mono);font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--amber);border:1px solid rgba(255,182,92,.4);background:rgba(255,182,92,.08);
+  padding:.28rem .6rem;border-radius:5px;
+}
+
+/* ---------- FAQ ---------- */
+.faq{border-top:1px solid var(--line-soft)}
+.faq details{border-bottom:1px solid var(--line-soft)}
+.faq summary{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:1.5rem;
+  padding:1.6rem 0;cursor:pointer;list-style:none;
+  font-size:clamp(1.02rem,1.7vw,1.2rem);font-weight:600;letter-spacing:-.015em;line-height:1.4;
+  transition:color .3s;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--cyan)}
+.faq .chev{
+  flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);
+  display:grid;place-items:center;transition:transform .45s var(--ease-out),border-color .3s,background .3s;
+  margin-top:.15rem;
+}
+.faq details[open] .chev{transform:rotate(45deg);border-color:var(--violet);background:rgba(110,92,216,.11)}
+.faq .answer{padding:0 0 1.75rem;max-width:68ch;color:var(--muted);font-size:.97rem;line-height:1.7}
+.faq details[open] .answer{animation:fadeIn .5s var(--ease-out)}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}

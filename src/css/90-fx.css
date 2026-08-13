@@ -1,0 +1,234 @@
+/* ============================================================
+   Efectos
+   Preloader · lienzo WebGL · follow-spot · riel de secciones
+   marquesina · lightbox · revelado por palabra
+   ============================================================ */
+
+/* ---------- Lienzo WebGL del hero ----------
+   Se inserta por JS. Si WebGL2 no está disponible o el usuario pidió
+   menos movimiento, no aparece y quedan las luces en CSS. */
+.stage-gl{
+  position:absolute;inset:0;z-index:-3;
+  width:100%;height:100%;
+  opacity:0;
+  transition:opacity 1.6s var(--ease-out);
+  pointer-events:none;
+}
+.stage-gl.ready{opacity:1}
+/* Cuando el WebGL toma el relevo, las luces CSS bajan a un rescoldo */
+.hero.gl-on .beams{opacity:.22;transition:opacity 1.6s var(--ease-out)}
+.hero.gl-on .spots{opacity:.12}
+
+
+/* ---------- Preloader ---------- */
+.preload{
+  position:fixed;inset:0;z-index:200;
+  background:var(--ink);
+  display:grid;place-items:center;
+  transition:opacity .7s var(--ease-out), visibility .7s;
+}
+.preload[hidden]{display:grid!important}          /* controlamos por clase, no por hidden */
+.preload.done{opacity:0;visibility:hidden;pointer-events:none}
+.preload-in{text-align:center;display:grid;gap:1.75rem;justify-items:center}
+.preload .mark-lg{width:54px;height:54px;opacity:.95}
+.preload-bar{
+  width:min(52vw,240px);height:1px;
+  background:var(--line);position:relative;overflow:hidden;
+}
+.preload-bar i{
+  position:absolute;inset:0 auto 0 0;width:0%;
+  background:var(--grad-led);
+  transition:width .25s linear;
+}
+.preload-num{
+  font-family:var(--mono);font-size:.68rem;letter-spacing:.24em;
+  color:var(--muted-2);font-variant-numeric:tabular-nums;
+}
+/* Sin JS el preloader nunca aparece */
+.no-js .preload{display:none}
+
+
+/* ---------- Barra de progreso de lectura ---------- */
+.progress{
+  position:absolute;inset:auto 0 0 0;height:1.5px;
+  background:var(--grad-led);
+  transform:scaleX(0);transform-origin:0 50%;
+  will-change:transform;
+}
+
+
+/* ---------- Follow-spot: un cañón de luz sigue al cursor ----------
+   Solo en dispositivos con puntero fino y sin reduced-motion. */
+.spotlight{
+  position:fixed;top:0;left:0;z-index:1;
+  width:620px;height:620px;margin:-310px 0 0 -310px;
+  border-radius:50%;
+  /* Muy tenue a propósito: se debe notar solo cuando pasa sobre algo
+     oscuro. Antes era violeta claro y se veía como un foco de juguete. */
+  background:radial-gradient(circle,rgba(220,201,166,.055),rgba(110,92,216,.03) 45%,transparent 70%);
+  mix-blend-mode:screen;
+  pointer-events:none;
+  opacity:0;transition:opacity .6s var(--ease);
+  will-change:transform;
+}
+.spotlight.on{opacity:1}
+@media(hover:none),(pointer:coarse){.spotlight{display:none}}
+
+
+/* ---------- Riel lateral de secciones ---------- */
+.rail{
+  position:fixed;right:1.75rem;top:50%;transform:translateY(-50%);
+  z-index:50;display:none;flex-direction:column;gap:.9rem;
+}
+@media(min-width:1180px){.rail{display:flex}}
+.rail a{
+  display:flex;align-items:center;gap:.7rem;justify-content:flex-end;
+  font-family:var(--mono);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--muted-2);opacity:.5;transition:opacity .4s var(--ease),color .4s;
+}
+.rail a span{
+  opacity:0;transform:translateX(6px);
+  transition:opacity .4s var(--ease-out),transform .4s var(--ease-out);
+}
+.rail a i{
+  width:22px;height:1px;background:currentColor;flex:none;
+  transition:width .45s var(--ease-out),background .4s;
+}
+.rail a:hover,.rail a:focus-visible{opacity:1;color:var(--text)}
+.rail a:hover span,.rail a:focus-visible span{opacity:1;transform:none}
+.rail a.active{opacity:1;color:var(--text)}
+.rail a.active i{width:40px;background:var(--champagne)}
+.rail a.active span{opacity:1;transform:none}
+
+
+/* ---------- Marquesina ---------- */
+.marquee{
+  overflow:hidden;
+  border-block:1px solid var(--line-soft);
+  background:var(--ink);
+  padding-block:1.15rem;
+  position:relative;
+  --speed:56s;
+}
+.marquee::before,.marquee::after{
+  content:"";position:absolute;top:0;bottom:0;width:12vw;z-index:2;pointer-events:none;
+}
+.marquee::before{left:0;background:linear-gradient(90deg,var(--ink),transparent)}
+.marquee::after{right:0;background:linear-gradient(270deg,var(--ink),transparent)}
+.marquee-track{
+  display:flex;width:max-content;
+  animation:slide var(--speed) linear infinite;
+}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-group{display:flex;align-items:center;flex:none}
+/* Cinta de servicios en mono pequeña, tipo teletipo.
+   Antes iba en serif display a 2.4rem con palabras alternando en
+   degradado: parecía una guirnalda de cumpleaños. Ahora es un dato
+   discreto que pasa, no un anuncio. */
+.marquee-group span{
+  font-family:var(--mono);
+  font-size:.7rem;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  padding-inline:1.5rem;
+  color:var(--muted-2);
+  white-space:nowrap;
+}
+.marquee-group i{
+  width:3px;height:3px;border-radius:50%;background:var(--muted-2);flex:none;opacity:.45;
+}
+@keyframes slide{to{transform:translate3d(-50%,0,0)}}
+
+
+/* ---------- Revelado por palabra ----------
+   El JS envuelve cada palabra en .w > .wi. El contenedor recorta,
+   la palabra sube desde abajo con retardo escalonado. */
+/* Si un elemento lleva .rv y .split a la vez, el bloque no se mueve:
+   manda la animación por palabra. Si no, el movimiento se duplica. */
+.rv.split{opacity:1;transform:none;transition:none}
+
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.wi{
+  display:inline-block;
+  /* Sin rotación. El giro de 2° hacía el revelado juguetón;
+     la subida limpia se lee como editorial. */
+  transform:translateY(102%);
+  opacity:0;
+  transition:transform 1.05s var(--ease-out),opacity .75s var(--ease-out);
+  transition-delay:calc(var(--wi,0)*32ms);
+}
+.split.in .wi{transform:none;opacity:1}
+
+
+/* ---------- Botones magnéticos ---------- */
+.btn.magnetic{will-change:transform}
+.btn.magnetic .btn-label{display:inline-flex;align-items:center;gap:.6rem;will-change:transform}
+
+
+/* ---------- Lightbox de la galería ---------- */
+.shot{cursor:zoom-in}
+.lightbox{
+  position:fixed;inset:0;z-index:150;
+  display:grid;place-items:center;
+  background:rgba(4,3,8,.92);
+  backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  opacity:0;visibility:hidden;
+  transition:opacity .45s var(--ease-out),visibility .45s;
+  padding:clamp(1rem,5vw,4rem);
+}
+.lightbox.open{opacity:1;visibility:visible}
+.lightbox-stage{
+  max-width:min(1100px,92vw);width:100%;
+  transform:scale(.97);transition:transform .5s var(--ease-out);
+}
+.lightbox.open .lightbox-stage{transform:none}
+.lightbox-stage>*{width:100%;border-radius:14px;overflow:hidden}
+.lightbox-cap{
+  margin-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;
+  font-family:var(--mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+}
+.lb-btn{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:rgba(255,255,255,.05);
+  display:grid;place-items:center;cursor:pointer;
+  transition:background .3s,border-color .3s,transform .3s var(--ease-out);
+}
+.lb-btn:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3)}
+.lb-prev{left:clamp(.5rem,2vw,2rem)}
+.lb-next{right:clamp(.5rem,2vw,2rem)}
+.lb-close{
+  position:absolute;top:clamp(1rem,3vw,2rem);right:clamp(1rem,3vw,2rem);
+  transform:none;
+}
+.lb-close:hover{transform:rotate(90deg)}
+@media(max-width:640px){.lb-prev,.lb-next{top:auto;bottom:1rem;transform:none}}
+
+
+/* El borde cónico girando alrededor del paquete destacado se eliminó.
+   Es un efecto de plantilla de SaaS: llama la atención pero abarata.
+   La tarjeta ya se distingue por fondo, borde y la insignia superior. */
+
+
+/* ---------- Sin JavaScript ----------
+   .no-js vive en <html> y main.js lo quita al arrancar. Si el JS está
+   desactivado, falla al cargar o lo bloquea una extensión, la clase se
+   queda — y entonces TODO tiene que verse igual, sin animaciones.
+   Sin esta regla la página se vería en blanco. */
+.no-js .rv,
+.no-js .split,
+.no-js .wi{opacity:1!important;transform:none!important}
+.no-js .preload,
+.no-js .rail,
+.no-js .spotlight{display:none}
+
+
+/* ---------- Respeto por reduced-motion ---------- */
+@media(prefers-reduced-motion:reduce){
+  .wi{transform:none;opacity:1;transition:none}
+  .marquee-track{animation:none;transform:none}
+  .plan.featured::after{animation:none}
+  .spotlight{display:none}
+  .preload{display:none}
+  .stage-gl{display:none}
+}

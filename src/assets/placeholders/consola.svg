@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img">
+  <defs>
+    <linearGradient id="skyconsola" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#131319"/><stop offset="1" stop-color="#0C0C11"/>
+    </linearGradient>
+    <radialGradient id="glowVconsola" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#6E5CD8" stop-opacity=".55"/><stop offset="1" stop-color="#6E5CD8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRconsola" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#C25478" stop-opacity=".45"/><stop offset="1" stop-color="#C25478" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIconsola" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#8FC4D6" stop-opacity=".3"/><stop offset="1" stop-color="#8FC4D6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beamconsola" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softconsola"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="soft2consola"><feGaussianBlur stdDeviation="22"/></filter>
+  </defs>
+    <rect width="1000" height="1000" fill="url(#skyconsola)"/>
+    <ellipse cx="500" cy="620" rx="440" ry="330" fill="url(#glowIconsola)" filter="url(#soft2consola)"/>
+    <rect x="120" y="470" width="760" height="300" rx="16" fill="#000" opacity=".7"/>
+    <rect x="150" y="500" width="700" height="86" rx="8" fill="#6E5CD8" opacity=".14"/>
+    <g>
+      <rect x="168" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="162" y="640" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="211" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="205" y="677" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="254" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="248" y="714" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="297" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="291" y="673" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="340" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="334" y="710" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="383" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="377" y="669" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="426" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="420" y="706" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="469" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="463" y="665" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="512" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="506" y="702" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="555" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="549" y="661" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="598" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="592" y="698" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="641" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="635" y="657" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="684" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="678" y="694" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="727" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="721" y="653" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="770" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="764" y="690" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/>
+      <rect x="813" y="612" width="12" height="128" rx="6" fill="#000" opacity=".6"/>
+      <rect x="807" y="649" width="24" height="15" rx="4" fill="#DCC9A6" opacity=".55"/></g>
+    <g><circle cx="560" cy="520" r="9" fill="#C25478" opacity=".4"/><circle cx="632" cy="520" r="9" fill="#C25478" opacity=".4"/><circle cx="704" cy="520" r="9" fill="#C25478" opacity=".4"/><circle cx="776" cy="520" r="9" fill="#C25478" opacity=".4"/><circle cx="560" cy="556" r="9" fill="#C25478" opacity=".4"/><circle cx="632" cy="556" r="9" fill="#C25478" opacity=".4"/><circle cx="704" cy="556" r="9" fill="#C25478" opacity=".4"/><circle cx="776" cy="556" r="9" fill="#C25478" opacity=".4"/></g>
+    <ellipse cx="500" cy="800" rx="380" ry="28" fill="#000" opacity=".4"/></svg>

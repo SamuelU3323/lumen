@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="{{LANG}}" data-wa="{{WA_NUMBER}}" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08080C">
+<title>{{l.title}} · {{BRAND_NAME}}</title>
+<meta name="description" content="{{l.title}} — {{BRAND_NAME}}, una línea de Producción Técnica SAS.">
+<meta name="robots" content="{{ROBOTS}}">
+<link rel="canonical" href="{{SITE_URL}}{{LEGAL_PATH}}">
+<link rel="stylesheet" href="/css/styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238FC4D6'/%3E%3Cstop offset='.55' stop-color='%236E5CD8'/%3E%3Cstop offset='1' stop-color='%23C25478'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%2308080C'/%3E%3Cpath d='M16 4 L25 28 H7 Z' fill='url(%23g)'/%3E%3C/svg%3E">
+</head>
+<body class="legal-page">
+
+<header class="nav is-stuck">
+  <div class="wrap nav-in">
+    <a class="brand" href="{{HOME_PATH}}">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="#0A0410">
+          <path d="M24 4 L38 44 H10 Z" opacity=".3"/><path d="M24 4 L31 44 H17 Z" opacity=".62"/><path d="M24 4 L26 44 H22 Z"/>
+        </svg>
+      </span>
+      <span>{{BRAND_NAME}}<small>{{t.nav.byline}}</small></span>
+    </a>
+    <a class="btn btn-ghost btn-sm" href="{{HOME_PATH}}">{{l.back}}</a>
+  </div>
+</header>
+
+<main class="legal" id="main">
+  <div class="wrap legal-in">
+    <p class="eyebrow"><span class="idx">[§]</span> {{l.updated}}: {{BUILD_DATE}}</p>
+    <h1 class="display h-lg">{{l.title}}</h1>
+    <p class="lede legal-intro">{{l.intro}}</p>
+
+    {{BLOCK:legalbody}}
+
+    <div class="legal-foot">
+      <a class="btn btn-primary" href="{{HOME_PATH}}">{{l.back}}</a>
+    </div>
+  </div>
+</main>
+
+{{BLOCK:footer}}
+
+<script type="module" src="/js/main.js"></script>
+</body>
+</html>
